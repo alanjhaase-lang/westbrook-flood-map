@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T22:06:36+10:00",
- "generated_at_text": "Sat 28 Nov 2026 10:06 PM AEST",
+ "generated_at": "2026-11-29T05:58:41+10:00",
+ "generated_at_text": "Sun 29 Nov 2026 05:58 AM AEST",
  "stale": false,
  "source": {
   "url": "https://data.qldtraffic.qld.gov.au/floodcameras.geojson"
@@ -269,8 +269,8 @@
    "lat": -26.39924,
    "lon": 152.9016,
    "image_ok": true,
-   "image_time": "2026-11-28T07:15:00+10:00",
-   "image_time_text": "Sat 28 Nov 2026 07:15 AM AEST",
+   "image_time": "2026-11-28T08:00:00+10:00",
+   "image_time_text": "Sat 28 Nov 2026 08:00 AM AEST",
    "image_stale": true
   },
   {
