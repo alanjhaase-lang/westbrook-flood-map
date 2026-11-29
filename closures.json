@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-11-29T11:06:14+10:00",
- "generated_at_text": "Sun 29 Nov 2026 11:06 AM AEST",
+ "generated_at": "2026-11-29T18:43:32+10:00",
+ "generated_at_text": "Sun 29 Nov 2026 06:43 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-11-29T11:04:26+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-11-29T18:42:33+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -29,8 +31,8 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 2,
-   "closed": 2,
+   "count": 1,
+   "closed": 1,
    "partial": 0
   },
   {
@@ -41,7 +43,7 @@
    "partial": 1
   }
  ],
- "count": 16,
+ "count": 15,
  "excluded": [],
  "closures": [
   {
@@ -449,8 +451,8 @@
    "information": "Proceed with caution.",
    "status": "Published",
    "start": "2026-11-13T05:58:00+10:00",
-   "last_updated": "2026-11-29T07:35:00+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 07:35 AM AEST",
+   "last_updated": "2026-11-29T11:35:00+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 11:35 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841415",
@@ -845,10 +847,10 @@
    }
   },
   {
-   "id": 845208,
-   "road": "Ipswich Rosewood Road",
-   "description": "Between McGearys Rd and Haigslea Amberley Rd",
-   "locality": "Jeebropilly",
+   "id": 845220,
+   "road": "Haigslea Amberley Road",
+   "description": "Between Bell Street and Toohey Road",
+   "locality": "Walloon",
    "lga": "Ipswich City",
    "event_type": "Flooding",
    "event_subtype": "Flash flooding",
@@ -857,191 +859,29 @@
    "impact_type": "Lanes affected",
    "severity": "partial",
    "direction": "Both directions",
-   "advice": "Proceed with caution",
+   "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-11-29T10:18:00+10:00",
-   "last_updated": "2026-11-29T10:18:57+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 10:18 AM AEST",
+   "start": "2026-11-29T11:28:00+10:00",
+   "last_updated": "2026-11-29T15:58:01+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 03:58 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845208",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845220",
    "region": "ipswich",
    "region_name": "Ipswich",
    "marker": [
-    -27.6463,
-    152.65334
+    -27.61662,
+    152.66197
    ],
    "geometry": {
-    "points": [],
-    "lines": [
+    "points": [
      [
-      [
-       -27.64399,
-       152.66576
-      ],
-      [
-       -27.64451,
-       152.66295
-      ],
-      [
-       -27.64454,
-       152.66277
-      ],
-      [
-       -27.64458,
-       152.66257
-      ],
-      [
-       -27.64462,
-       152.66237
-      ],
-      [
-       -27.64476,
-       152.66161
-      ],
-      [
-       -27.64495,
-       152.66058
-      ],
-      [
-       -27.6451,
-       152.65978
-      ],
-      [
-       -27.64514,
-       152.65959
-      ],
-      [
-       -27.64521,
-       152.65919
-      ],
-      [
-       -27.64525,
-       152.65899
-      ],
-      [
-       -27.64532,
-       152.65859
-      ],
-      [
-       -27.64559,
-       152.6572
-      ],
-      [
-       -27.64562,
-       152.657
-      ],
-      [
-       -27.6458,
-       152.65606
-      ],
-      [
-       -27.64589,
-       152.65556
-      ],
-      [
-       -27.64597,
-       152.65513
-      ],
-      [
-       -27.646,
-       152.65494
-      ],
-      [
-       -27.64617,
-       152.65401
-      ],
-      [
-       -27.6463,
-       152.65334
-      ],
-      [
-       -27.64634,
-       152.65315
-      ],
-      [
-       -27.64638,
-       152.65295
-      ],
-      [
-       -27.64649,
-       152.65235
-      ],
-      [
-       -27.64653,
-       152.65215
-      ],
-      [
-       -27.64657,
-       152.65195
-      ],
-      [
-       -27.64668,
-       152.65134
-      ],
-      [
-       -27.64672,
-       152.65116
-      ],
-      [
-       -27.64675,
-       152.65096
-      ],
-      [
-       -27.64686,
-       152.65037
-      ],
-      [
-       -27.6469,
-       152.6502
-      ],
-      [
-       -27.6469,
-       152.65017
-      ],
-      [
-       -27.64694,
-       152.64997
-      ],
-      [
-       -27.64728,
-       152.64816
-      ],
-      [
-       -27.64785,
-       152.6451
-      ],
-      [
-       -27.64805,
-       152.64401
-      ],
-      [
-       -27.64809,
-       152.64381
-      ],
-      [
-       -27.64816,
-       152.64341
-      ],
-      [
-       -27.64831,
-       152.64262
-      ],
-      [
-       -27.64855,
-       152.64132
-      ],
-      [
-       -27.64857,
-       152.64121
-      ],
-      [
-       -27.64858,
-       152.64112
-      ]
+      -27.61662,
+      152.66197
      ]
-    ]
+    ],
+    "lines": []
    }
   },
   {
@@ -1061,8 +901,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-29T09:11:00+10:00",
-   "last_updated": "2026-11-29T09:13:08+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 09:13 AM AEST",
+   "last_updated": "2026-11-29T15:58:00+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 03:58 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845194",
@@ -1165,44 +1005,6 @@
      [
       -27.35492,
       152.94808
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 845205,
-   "road": "Mott Street",
-   "description": null,
-   "locality": "Strathpine",
-   "lga": "Moreton Bay Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-28T23:15:00+10:00",
-   "last_updated": "2026-11-29T10:00:02+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 10:00 AM AEST",
-   "provided_by": "City of Moreton Bay",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845205",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.31307,
-    152.99036
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.31307,
-      152.99036
      ]
     ],
     "lines": []
