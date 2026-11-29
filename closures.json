@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-11-29T05:58:38+10:00",
- "generated_at_text": "Sun 29 Nov 2026 05:58 AM AEST",
+ "generated_at": "2026-11-29T11:06:14+10:00",
+ "generated_at_text": "Sun 29 Nov 2026 11:06 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-11-29T05:56:55+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-11-29T11:04:26+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -24,15 +22,15 @@
   {
    "id": "ipswich",
    "name": "Ipswich",
-   "count": 0,
+   "count": 2,
    "closed": 0,
-   "partial": 0
+   "partial": 2
   },
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 1,
-   "closed": 1,
+   "count": 2,
+   "closed": 2,
    "partial": 0
   },
   {
@@ -43,7 +41,7 @@
    "partial": 1
   }
  ],
- "count": 13,
+ "count": 16,
  "excluded": [],
  "closures": [
   {
@@ -451,8 +449,8 @@
    "information": "Proceed with caution.",
    "status": "Published",
    "start": "2026-11-13T05:58:00+10:00",
-   "last_updated": "2026-11-28T22:28:21+10:00",
-   "last_updated_text": "Sat 28 Nov 2026 10:28 PM AEST",
+   "last_updated": "2026-11-29T07:35:00+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 07:35 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841415",
@@ -847,6 +845,294 @@
    }
   },
   {
+   "id": 845208,
+   "road": "Ipswich Rosewood Road",
+   "description": "Between McGearys Rd and Haigslea Amberley Rd",
+   "locality": "Jeebropilly",
+   "lga": "Ipswich City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-29T10:18:00+10:00",
+   "last_updated": "2026-11-29T10:18:57+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 10:18 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845208",
+   "region": "ipswich",
+   "region_name": "Ipswich",
+   "marker": [
+    -27.6463,
+    152.65334
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.64399,
+       152.66576
+      ],
+      [
+       -27.64451,
+       152.66295
+      ],
+      [
+       -27.64454,
+       152.66277
+      ],
+      [
+       -27.64458,
+       152.66257
+      ],
+      [
+       -27.64462,
+       152.66237
+      ],
+      [
+       -27.64476,
+       152.66161
+      ],
+      [
+       -27.64495,
+       152.66058
+      ],
+      [
+       -27.6451,
+       152.65978
+      ],
+      [
+       -27.64514,
+       152.65959
+      ],
+      [
+       -27.64521,
+       152.65919
+      ],
+      [
+       -27.64525,
+       152.65899
+      ],
+      [
+       -27.64532,
+       152.65859
+      ],
+      [
+       -27.64559,
+       152.6572
+      ],
+      [
+       -27.64562,
+       152.657
+      ],
+      [
+       -27.6458,
+       152.65606
+      ],
+      [
+       -27.64589,
+       152.65556
+      ],
+      [
+       -27.64597,
+       152.65513
+      ],
+      [
+       -27.646,
+       152.65494
+      ],
+      [
+       -27.64617,
+       152.65401
+      ],
+      [
+       -27.6463,
+       152.65334
+      ],
+      [
+       -27.64634,
+       152.65315
+      ],
+      [
+       -27.64638,
+       152.65295
+      ],
+      [
+       -27.64649,
+       152.65235
+      ],
+      [
+       -27.64653,
+       152.65215
+      ],
+      [
+       -27.64657,
+       152.65195
+      ],
+      [
+       -27.64668,
+       152.65134
+      ],
+      [
+       -27.64672,
+       152.65116
+      ],
+      [
+       -27.64675,
+       152.65096
+      ],
+      [
+       -27.64686,
+       152.65037
+      ],
+      [
+       -27.6469,
+       152.6502
+      ],
+      [
+       -27.6469,
+       152.65017
+      ],
+      [
+       -27.64694,
+       152.64997
+      ],
+      [
+       -27.64728,
+       152.64816
+      ],
+      [
+       -27.64785,
+       152.6451
+      ],
+      [
+       -27.64805,
+       152.64401
+      ],
+      [
+       -27.64809,
+       152.64381
+      ],
+      [
+       -27.64816,
+       152.64341
+      ],
+      [
+       -27.64831,
+       152.64262
+      ],
+      [
+       -27.64855,
+       152.64132
+      ],
+      [
+       -27.64857,
+       152.64121
+      ],
+      [
+       -27.64858,
+       152.64112
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 845194,
+   "road": "Rosewood Warrill View Road",
+   "description": "At Bremer River",
+   "locality": "Ebenezer",
+   "lga": "Ipswich City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-29T09:11:00+10:00",
+   "last_updated": "2026-11-29T09:13:08+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 09:13 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845194",
+   "region": "ipswich",
+   "region_name": "Ipswich",
+   "marker": [
+    -27.66323,
+    152.59053
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.66159,
+       152.58988
+      ],
+      [
+       -27.66202,
+       152.59004
+      ],
+      [
+       -27.66261,
+       152.59027
+      ],
+      [
+       -27.66289,
+       152.59039
+      ],
+      [
+       -27.66308,
+       152.59047
+      ],
+      [
+       -27.66323,
+       152.59053
+      ],
+      [
+       -27.6635,
+       152.59067
+      ],
+      [
+       -27.66361,
+       152.59073
+      ],
+      [
+       -27.66384,
+       152.59085
+      ],
+      [
+       -27.66385,
+       152.59086
+      ],
+      [
+       -27.66388,
+       152.59088
+      ],
+      [
+       -27.66431,
+       152.59113
+      ],
+      [
+       -27.66436,
+       152.59116
+      ]
+     ]
+    ]
+   }
+  },
+  {
    "id": 717127,
    "road": "Dugandan Road",
    "description": "Flood Damage at Bunya Crossing Reserve car park",
@@ -879,6 +1165,44 @@
      [
       -27.35492,
       152.94808
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 845205,
+   "road": "Mott Street",
+   "description": null,
+   "locality": "Strathpine",
+   "lga": "Moreton Bay Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-28T23:15:00+10:00",
+   "last_updated": "2026-11-29T10:00:02+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 10:00 AM AEST",
+   "provided_by": "City of Moreton Bay",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845205",
+   "region": "brisbane",
+   "region_name": "Brisbane",
+   "marker": [
+    -27.31307,
+    152.99036
+   ],
+   "geometry": {
+    "points": [
+     [
+      -27.31307,
+      152.99036
      ]
     ],
     "lines": []
