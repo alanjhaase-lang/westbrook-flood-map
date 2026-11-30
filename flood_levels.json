@@ -44,7 +44,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.040702.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-11-30"
   },
   "040709": {
    "minor": 3.0,
@@ -359,7 +359,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540063.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-11-30"
   },
   "540064": {
    "minor": 3.0,
@@ -368,7 +368,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540064.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-11-30"
   },
   "540065": {
    "minor": 2.0,
@@ -773,7 +773,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540194.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-11-30"
   },
   "540195": {
    "minor": 2.5,
@@ -1061,7 +1061,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540313.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-11-30"
   },
   "540314": {
    "minor": 4.0,
@@ -1070,7 +1070,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540314.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-11-30"
   },
   "540316": {
    "minor": 1.0,
@@ -1250,7 +1250,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540388.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-11-30"
   },
   "540398": {
    "minor": 7.0,
@@ -1700,7 +1700,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540574.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-11-30"
   },
   "540596": {
    "minor": 6.0,

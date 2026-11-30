@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-11-30T09:07:57+10:00",
- "generated_at_text": "Mon 30 Nov 2026 09:07 AM AEST",
+ "generated_at": "2026-11-30T14:12:23+10:00",
+ "generated_at_text": "Mon 30 Nov 2026 02:12 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-11-30T09:07:38+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-11-30T14:04:05+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,16 +15,16 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 11,
-   "closed": 1,
+   "count": 13,
+   "closed": 3,
    "partial": 10
   },
   {
    "id": "ipswich",
    "name": "Ipswich",
-   "count": 2,
+   "count": 0,
    "closed": 0,
-   "partial": 2
+   "partial": 0
   },
   {
    "id": "brisbane",
@@ -46,6 +44,164 @@
  "count": 15,
  "excluded": [],
  "closures": [
+  {
+   "id": 845435,
+   "road": "Fysh Road / Yarramalong Road / Yarramalong Road",
+   "description": "Between Millmerran Leyburn and Fysh Roads",
+   "locality": "Tummaville",
+   "lga": "Toowoomba Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "All directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-30T09:22:00+10:00",
+   "last_updated": "2026-11-30T09:24:04+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 09:24 AM AEST",
+   "provided_by": "Toowoomba Regional",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845435",
+   "region": "westbrook",
+   "region_name": "Westbrook / Toowoomba",
+   "marker": [
+    -27.83571,
+    151.44993
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.81511,
+       151.45375
+      ],
+      [
+       -27.82958,
+       151.45074
+      ],
+      [
+       -27.83449,
+       151.44966
+      ],
+      [
+       -27.83454,
+       151.4496
+      ],
+      [
+       -27.83461,
+       151.44952
+      ],
+      [
+       -27.83468,
+       151.44944
+      ],
+      [
+       -27.83475,
+       151.44937
+      ],
+      [
+       -27.83482,
+       151.44932
+      ],
+      [
+       -27.83485,
+       151.4493
+      ],
+      [
+       -27.83489,
+       151.4493
+      ],
+      [
+       -27.83493,
+       151.44929
+      ],
+      [
+       -27.83498,
+       151.4493
+      ],
+      [
+       -27.83502,
+       151.4493
+      ],
+      [
+       -27.83505,
+       151.44931
+      ],
+      [
+       -27.8351,
+       151.44933
+      ],
+      [
+       -27.83514,
+       151.44936
+      ],
+      [
+       -27.83567,
+       151.44991
+      ],
+      [
+       -27.83571,
+       151.44993
+      ],
+      [
+       -27.83576,
+       151.44996
+      ],
+      [
+       -27.8358,
+       151.44998
+      ],
+      [
+       -27.83584,
+       151.44999
+      ],
+      [
+       -27.83591,
+       151.44999
+      ],
+      [
+       -27.83599,
+       151.45
+      ],
+      [
+       -27.83607,
+       151.45001
+      ],
+      [
+       -27.83717,
+       151.44986
+      ],
+      [
+       -27.83862,
+       151.44964
+      ],
+      [
+       -27.83871,
+       151.44963
+      ],
+      [
+       -27.83878,
+       151.45012
+      ]
+     ],
+     [
+      [
+       -27.83878,
+       151.45014
+      ],
+      [
+       -27.86253,
+       151.44641
+      ]
+     ]
+    ]
+   }
+  },
   {
    "id": 750590,
    "road": "Laidley Creek West Road",
@@ -116,6 +272,44 @@
       ]
      ]
     ]
+   }
+  },
+  {
+   "id": 845520,
+   "road": "Tummaville Road",
+   "description": null,
+   "locality": "Scrubby Mountain",
+   "lga": "Toowoomba Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Road damage",
+   "due_to": "Earlier flooding",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "All directions",
+   "advice": "Use alternative route",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-30T14:00:00+10:00",
+   "last_updated": "2026-11-30T14:04:02+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 02:04 PM AEST",
+   "provided_by": "Toowoomba Regional",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845520",
+   "region": "westbrook",
+   "region_name": "Westbrook / Toowoomba",
+   "marker": [
+    -27.78794,
+    151.55919
+   ],
+   "geometry": {
+    "points": [
+     [
+      -27.78794,
+      151.55919
+     ]
+    ],
+    "lines": []
    }
   },
   {
@@ -227,8 +421,8 @@
    "information": "Caution - road damage due to flooding",
    "status": "Published",
    "start": "2026-10-28T09:15:00+10:00",
-   "last_updated": "2026-11-28T13:17:43+10:00",
-   "last_updated_text": "Sat 28 Nov 2026 01:17 PM AEST",
+   "last_updated": "2026-11-30T13:17:42+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 01:17 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837831",
@@ -399,8 +593,8 @@
    "information": "1 lane of bridge closed",
    "status": "Published",
    "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-11-28T13:17:34+10:00",
-   "last_updated_text": "Sat 28 Nov 2026 01:17 PM AEST",
+   "last_updated": "2026-11-30T13:17:34+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 01:17 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
@@ -435,27 +629,27 @@
    }
   },
   {
-   "id": 841415,
+   "id": 845433,
    "road": "Oakey Pittsworth Road",
    "description": "Motley Mount Tyson Road.",
    "locality": "Motley",
    "lga": "Toowoomba Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
+   "event_type": "Hazard",
+   "event_subtype": "Road damage",
+   "due_to": "Earlier flooding",
    "impact": "All lanes affected",
    "impact_type": "Lanes affected",
    "severity": "partial",
    "direction": "Both directions",
    "advice": "Reduced speed limit (60km/h)",
-   "information": "Proceed with caution.",
+   "information": null,
    "status": "Published",
-   "start": "2026-11-13T05:58:00+10:00",
-   "last_updated": "2026-11-30T06:10:41+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 06:10 AM AEST",
+   "start": "2026-11-30T09:09:00+10:00",
+   "last_updated": "2026-11-30T09:10:42+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 09:10 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841415",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845433",
    "region": "westbrook",
    "region_name": "Westbrook / Toowoomba",
    "marker": [
@@ -844,132 +1038,6 @@
      ]
     ],
     "lines": []
-   }
-  },
-  {
-   "id": 845220,
-   "road": "Haigslea Amberley Road",
-   "description": "Between Bell Street and Toohey Road",
-   "locality": "Walloon",
-   "lga": "Ipswich City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-29T11:28:00+10:00",
-   "last_updated": "2026-11-30T06:10:33+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 06:10 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845220",
-   "region": "ipswich",
-   "region_name": "Ipswich",
-   "marker": [
-    -27.61662,
-    152.66197
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.61662,
-      152.66197
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 845194,
-   "road": "Rosewood Warrill View Road",
-   "description": "At Bremer River",
-   "locality": "Ebenezer",
-   "lga": "Ipswich City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-29T09:11:00+10:00",
-   "last_updated": "2026-11-30T06:10:32+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 06:10 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845194",
-   "region": "ipswich",
-   "region_name": "Ipswich",
-   "marker": [
-    -27.66323,
-    152.59053
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.66159,
-       152.58988
-      ],
-      [
-       -27.66202,
-       152.59004
-      ],
-      [
-       -27.66261,
-       152.59027
-      ],
-      [
-       -27.66289,
-       152.59039
-      ],
-      [
-       -27.66308,
-       152.59047
-      ],
-      [
-       -27.66323,
-       152.59053
-      ],
-      [
-       -27.6635,
-       152.59067
-      ],
-      [
-       -27.66361,
-       152.59073
-      ],
-      [
-       -27.66384,
-       152.59085
-      ],
-      [
-       -27.66385,
-       152.59086
-      ],
-      [
-       -27.66388,
-       152.59088
-      ],
-      [
-       -27.66431,
-       152.59113
-      ],
-      [
-       -27.66436,
-       152.59116
-      ]
-     ]
-    ]
    }
   },
   {
