@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-11-30T14:12:23+10:00",
- "generated_at_text": "Mon 30 Nov 2026 02:12 PM AEST",
+ "generated_at": "2026-12-01T01:28:22+10:00",
+ "generated_at_text": "Tue 01 Dec 2026 01:28 AM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-11-30T14:04:05+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-01T01:24:35+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -15,8 +17,8 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 13,
-   "closed": 3,
+   "count": 12,
+   "closed": 2,
    "partial": 10
   },
   {
@@ -41,8 +43,16 @@
    "partial": 1
   }
  ],
- "count": 15,
- "excluded": [],
+ "count": 14,
+ "excluded": [
+  {
+   "id": 750590,
+   "road": "Laidley Creek West Road",
+   "locality": "Mulgowie",
+   "lga": "Lockyer Valley Regional",
+   "reason": "ended 2026-11-30T14:26:00+10:00"
+  }
+ ],
  "closures": [
   {
    "id": 845435,
@@ -203,78 +213,6 @@
    }
   },
   {
-   "id": 750590,
-   "road": "Laidley Creek West Road",
-   "description": "Road Closed - Seek Alternative Route",
-   "locality": "Mulgowie",
-   "lga": "Lockyer Valley Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Road damage",
-   "due_to": "Earlier flooding",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Diversions are in place",
-   "information": null,
-   "status": "Published",
-   "start": "2026-06-30T14:26:00+10:00",
-   "last_updated": "2026-11-23T06:24:01+10:00",
-   "last_updated_text": "Mon 23 Nov 2026 06:24 AM AEST",
-   "provided_by": "Lockyer Valley Regional Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/750590",
-   "region": "westbrook",
-   "region_name": "Westbrook / Toowoomba",
-   "marker": [
-    -27.70903,
-    152.3569
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.70813,
-       152.35754
-      ],
-      [
-       -27.70848,
-       152.35724
-      ],
-      [
-       -27.70869,
-       152.35709
-      ],
-      [
-       -27.70887,
-       152.35697
-      ],
-      [
-       -27.70903,
-       152.3569
-      ],
-      [
-       -27.70917,
-       152.35683
-      ],
-      [
-       -27.70931,
-       152.3568
-      ],
-      [
-       -27.70962,
-       152.35677
-      ],
-      [
-       -27.71022,
-       152.35674
-      ]
-     ]
-    ]
-   }
-  },
-  {
    "id": 845520,
    "road": "Tummaville Road",
    "description": null,
@@ -421,8 +359,8 @@
    "information": "Caution - road damage due to flooding",
    "status": "Published",
    "start": "2026-10-28T09:15:00+10:00",
-   "last_updated": "2026-11-30T13:17:42+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 01:17 PM AEST",
+   "last_updated": "2026-11-30T14:38:31+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 02:38 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837831",
@@ -593,8 +531,8 @@
    "information": "1 lane of bridge closed",
    "status": "Published",
    "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-11-30T13:17:34+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 01:17 PM AEST",
+   "last_updated": "2026-11-30T14:38:35+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 02:38 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
