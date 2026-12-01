@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-01T01:28:22+10:00",
- "generated_at_text": "Tue 01 Dec 2026 01:28 AM AEST",
+ "generated_at": "2026-12-01T16:00:10+10:00",
+ "generated_at_text": "Tue 01 Dec 2026 04:00 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-01T01:24:35+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-01T16:00:03+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -71,8 +69,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T09:22:00+10:00",
-   "last_updated": "2026-11-30T09:24:04+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 09:24 AM AEST",
+   "last_updated": "2026-12-01T07:06:17+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845435",
@@ -213,41 +211,75 @@
    }
   },
   {
-   "id": 845520,
-   "road": "Tummaville Road",
+   "id": 845725,
+   "road": "MacWilliam Road",
    "description": null,
-   "locality": "Scrubby Mountain",
+   "locality": "Tummaville",
    "lga": "Toowoomba Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Road damage",
-   "due_to": "Earlier flooding",
+   "event_type": "Flooding",
+   "event_subtype": "Long-term flooding",
+   "due_to": "Flooding of river",
    "impact": "Road closed to all traffic",
    "impact_type": "Closures",
    "severity": "closed",
    "direction": "All directions",
-   "advice": "Use alternative route",
+   "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-11-30T14:00:00+10:00",
-   "last_updated": "2026-11-30T14:04:02+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 02:04 PM AEST",
+   "start": "2026-11-05T14:26:00+10:00",
+   "last_updated": "2026-12-01T12:10:04+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 12:10 PM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845520",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845725",
    "region": "westbrook",
    "region_name": "Westbrook / Toowoomba",
    "marker": [
-    -27.78794,
-    151.55919
+    -27.88677,
+    151.52582
    ],
    "geometry": {
-    "points": [
+    "points": [],
+    "lines": [
      [
-      -27.78794,
-      151.55919
+      [
+       -27.88706,
+       151.5256
+      ],
+      [
+       -27.88695,
+       151.52566
+      ],
+      [
+       -27.88684,
+       151.52573
+      ],
+      [
+       -27.8868,
+       151.52577
+      ],
+      [
+       -27.88677,
+       151.52582
+      ],
+      [
+       -27.88672,
+       151.5259
+      ],
+      [
+       -27.88669,
+       151.526
+      ],
+      [
+       -27.88666,
+       151.52614
+      ],
+      [
+       -27.88666,
+       151.52622
+      ]
      ]
-    ],
-    "lines": []
+    ]
    }
   },
   {
@@ -267,8 +299,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-14T18:15:00+10:00",
-   "last_updated": "2026-11-25T06:24:06+10:00",
-   "last_updated_text": "Wed 25 Nov 2026 06:24 AM AEST",
+   "last_updated": "2026-12-01T07:06:09+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841789",
@@ -315,8 +347,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-14T18:00:00+10:00",
-   "last_updated": "2026-11-25T06:24:05+10:00",
-   "last_updated_text": "Wed 25 Nov 2026 06:24 AM AEST",
+   "last_updated": "2026-12-01T07:06:06+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841788",
@@ -397,8 +429,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-16T10:41:00+10:00",
-   "last_updated": "2026-11-25T06:24:12+10:00",
-   "last_updated_text": "Wed 25 Nov 2026 06:24 AM AEST",
+   "last_updated": "2026-12-01T07:08:04+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:08 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/842082",
@@ -487,8 +519,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-18T11:15:00+10:00",
-   "last_updated": "2026-11-25T06:24:17+10:00",
-   "last_updated_text": "Wed 25 Nov 2026 06:24 AM AEST",
+   "last_updated": "2026-12-01T07:06:12+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/842681",
@@ -621,8 +653,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-10-26T12:24:00+10:00",
-   "last_updated": "2026-11-25T06:24:01+10:00",
-   "last_updated_text": "Wed 25 Nov 2026 06:24 AM AEST",
+   "last_updated": "2026-12-01T07:06:04+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837290",
@@ -957,8 +989,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-19T07:37:00+10:00",
-   "last_updated": "2026-11-25T06:24:18+10:00",
-   "last_updated_text": "Wed 25 Nov 2026 06:24 AM AEST",
+   "last_updated": "2026-12-01T13:36:02+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 01:36 PM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/842919",
