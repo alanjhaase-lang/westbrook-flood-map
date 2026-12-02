@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T16:00:10+10:00",
- "generated_at_text": "Tue 01 Dec 2026 04:00 PM AEST",
+ "generated_at": "2026-12-02T12:01:15+10:00",
+ "generated_at_text": "Wed 02 Dec 2026 12:01 PM AEST",
  "stale": false,
  "source": {
   "used": "api",
   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-01T16:00:03+10:00",
+  "feed_published": "2026-12-02T12:00:03+10:00",
   "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
@@ -69,20 +69,30 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T09:22:00+10:00",
-   "last_updated": "2026-12-01T07:06:17+10:00",
-   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
+   "last_updated": "2026-12-02T06:14:02+10:00",
+   "last_updated_text": "Wed 02 Dec 2026 06:14 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845435",
    "region": "westbrook",
    "region_name": "Westbrook / Toowoomba",
    "marker": [
-    -27.83571,
-    151.44993
+    -27.83567,
+    151.44991
    ],
    "geometry": {
     "points": [],
     "lines": [
+     [
+      [
+       -27.83878,
+       151.45014
+      ],
+      [
+       -27.86253,
+       151.44641
+      ]
+     ],
      [
       [
        -27.81511,
@@ -149,6 +159,14 @@
        151.44936
       ],
       [
+       -27.83525,
+       151.44948
+      ],
+      [
+       -27.83541,
+       151.44964
+      ],
+      [
        -27.83567,
        151.44991
       ],
@@ -196,16 +214,6 @@
        -27.83878,
        151.45012
       ]
-     ],
-     [
-      [
-       -27.83878,
-       151.45014
-      ],
-      [
-       -27.86253,
-       151.44641
-      ]
      ]
     ]
    }
@@ -227,8 +235,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-05T14:26:00+10:00",
-   "last_updated": "2026-12-01T12:10:04+10:00",
-   "last_updated_text": "Tue 01 Dec 2026 12:10 PM AEST",
+   "last_updated": "2026-12-02T09:54:02+10:00",
+   "last_updated_text": "Wed 02 Dec 2026 09:54 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845725",
@@ -615,8 +623,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T09:09:00+10:00",
-   "last_updated": "2026-11-30T09:10:42+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 09:10 AM AEST",
+   "last_updated": "2026-12-02T09:32:15+10:00",
+   "last_updated_text": "Wed 02 Dec 2026 09:32 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845433",

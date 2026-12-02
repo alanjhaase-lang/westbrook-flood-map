@@ -62,7 +62,7 @@
    "datum": "AHD",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.040713.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-02"
   },
   "040755": {
    "minor": 5.0,
@@ -125,7 +125,7 @@
    "datum": "AHD",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.040812.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-02"
   },
   "040813": {
    "minor": 2.0,
@@ -161,7 +161,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.040831.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-02"
   },
   "040836": {
    "minor": 10.0,
@@ -764,7 +764,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540192.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-02"
   },
   "540194": {
    "minor": 6.0,
@@ -809,7 +809,7 @@
    "datum": "AHD",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540201.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-02"
   },
   "540204": {
    "minor": null,
@@ -1862,7 +1862,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540661.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-02"
   },
   "540664": {
    "minor": null,
@@ -1898,7 +1898,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540670.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-02"
   },
   "540672": {
    "minor": null,
@@ -1943,7 +1943,7 @@
    "datum": "AHD",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540682.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-02"
   },
   "540683": {
    "minor": 2.4,
