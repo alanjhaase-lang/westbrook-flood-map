@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-04T11:20:01+10:00",
- "generated_at_text": "Fri 04 Dec 2026 11:20 AM AEST",
+ "generated_at": "2026-12-04T23:35:07+10:00",
+ "generated_at_text": "Fri 04 Dec 2026 11:35 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-04T11:18:40+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-04T23:27:29+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -15,8 +17,8 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 12,
-   "closed": 2,
+   "count": 13,
+   "closed": 3,
    "partial": 10
   },
   {
@@ -41,7 +43,7 @@
    "partial": 1
   }
  ],
- "count": 15,
+ "count": 16,
  "excluded": [
   {
    "id": 750590,
@@ -52,6 +54,276 @@
   }
  ],
  "closures": [
+  {
+   "id": 846514,
+   "road": "Bostock Road",
+   "description": null,
+   "locality": "Condamine Plains / Pampas",
+   "lga": "Toowoomba Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "All directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-01T09:02:00+10:00",
+   "last_updated": "2026-12-04T11:56:21+10:00",
+   "last_updated_text": "Fri 04 Dec 2026 11:56 AM AEST",
+   "provided_by": "Toowoomba Regional",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/846514",
+   "region": "westbrook",
+   "region_name": "Westbrook / Toowoomba",
+   "marker": [
+    -27.75631,
+    151.33819
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.75174,
+       151.35292
+      ],
+      [
+       -27.75164,
+       151.35323
+      ],
+      [
+       -27.75109,
+       151.35497
+      ],
+      [
+       -27.75055,
+       151.35669
+      ],
+      [
+       -27.75019,
+       151.35783
+      ],
+      [
+       -27.74977,
+       151.35919
+      ],
+      [
+       -27.74937,
+       151.36045
+      ],
+      [
+       -27.74901,
+       151.36162
+      ],
+      [
+       -27.74859,
+       151.36298
+      ],
+      [
+       -27.74823,
+       151.36403
+      ],
+      [
+       -27.7474,
+       151.36665
+      ],
+      [
+       -27.74682,
+       151.36848
+      ],
+      [
+       -27.74627,
+       151.37018
+      ],
+      [
+       -27.74552,
+       151.37261
+      ],
+      [
+       -27.74541,
+       151.37296
+      ],
+      [
+       -27.74535,
+       151.37313
+      ],
+      [
+       -27.7453,
+       151.37326
+      ],
+      [
+       -27.74523,
+       151.37341
+      ],
+      [
+       -27.73535,
+       151.38958
+      ],
+      [
+       -27.72604,
+       151.40317
+      ]
+     ],
+     [
+      [
+       -27.7527,
+       151.34974
+      ],
+      [
+       -27.75283,
+       151.34931
+      ],
+      [
+       -27.75316,
+       151.34828
+      ],
+      [
+       -27.75381,
+       151.3462
+      ],
+      [
+       -27.75418,
+       151.34503
+      ],
+      [
+       -27.75452,
+       151.34396
+      ],
+      [
+       -27.75491,
+       151.34269
+      ],
+      [
+       -27.75631,
+       151.33819
+      ],
+      [
+       -27.75663,
+       151.33713
+      ],
+      [
+       -27.75694,
+       151.33617
+      ],
+      [
+       -27.7572,
+       151.33532
+      ],
+      [
+       -27.75744,
+       151.33454
+      ],
+      [
+       -27.75758,
+       151.33415
+      ],
+      [
+       -27.75772,
+       151.33377
+      ],
+      [
+       -27.75784,
+       151.33348
+      ],
+      [
+       -27.75811,
+       151.33292
+      ],
+      [
+       -27.75839,
+       151.33238
+      ],
+      [
+       -27.75868,
+       151.33183
+      ],
+      [
+       -27.75925,
+       151.33075
+      ],
+      [
+       -27.75968,
+       151.32994
+      ],
+      [
+       -27.75976,
+       151.32978
+      ],
+      [
+       -27.76206,
+       151.32553
+      ],
+      [
+       -27.76874,
+       151.32018
+      ],
+      [
+       -27.77125,
+       151.31841
+      ],
+      [
+       -27.77336,
+       151.31693
+      ],
+      [
+       -27.77544,
+       151.31545
+      ],
+      [
+       -27.77573,
+       151.31525
+      ],
+      [
+       -27.77613,
+       151.31492
+      ],
+      [
+       -27.77616,
+       151.3149
+      ],
+      [
+       -27.77634,
+       151.31476
+      ],
+      [
+       -27.77648,
+       151.3146
+      ],
+      [
+       -27.77671,
+       151.31433
+      ],
+      [
+       -27.77706,
+       151.31388
+      ],
+      [
+       -27.77742,
+       151.31338
+      ],
+      [
+       -27.77913,
+       151.311
+      ],
+      [
+       -27.78102,
+       151.30843
+      ],
+      [
+       -27.78135,
+       151.30799
+      ],
+      [
+       -27.78276,
+       151.306
+      ]
+     ]
+    ]
+   }
+  },
   {
    "id": 845435,
    "road": "Fysh Road / Yarramalong Road / Yarramalong Road",
@@ -69,8 +341,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T09:22:00+10:00",
-   "last_updated": "2026-12-03T08:12:02+10:00",
-   "last_updated_text": "Thu 03 Dec 2026 08:12 AM AEST",
+   "last_updated": "2026-12-04T11:56:04+10:00",
+   "last_updated_text": "Fri 04 Dec 2026 11:56 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845435",
@@ -83,6 +355,16 @@
    "geometry": {
     "points": [],
     "lines": [
+     [
+      [
+       -27.83878,
+       151.45014
+      ],
+      [
+       -27.86253,
+       151.44641
+      ]
+     ],
      [
       [
        -27.81511,
@@ -204,16 +486,6 @@
        -27.83878,
        151.45012
       ]
-     ],
-     [
-      [
-       -27.83878,
-       151.45014
-      ],
-      [
-       -27.86253,
-       151.44641
-      ]
      ]
     ]
    }
@@ -235,8 +507,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-05T14:26:00+10:00",
-   "last_updated": "2026-12-03T12:52:01+10:00",
-   "last_updated_text": "Thu 03 Dec 2026 12:52 PM AEST",
+   "last_updated": "2026-12-04T11:56:01+10:00",
+   "last_updated_text": "Fri 04 Dec 2026 11:56 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845725",
@@ -399,8 +671,8 @@
    "information": "Caution - road damage due to flooding",
    "status": "Published",
    "start": "2026-10-28T09:15:00+10:00",
-   "last_updated": "2026-12-02T15:23:02+10:00",
-   "last_updated_text": "Wed 02 Dec 2026 03:23 PM AEST",
+   "last_updated": "2026-12-04T17:50:52+10:00",
+   "last_updated_text": "Fri 04 Dec 2026 05:50 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837831",
@@ -571,8 +843,8 @@
    "information": "1 lane of bridge closed",
    "status": "Published",
    "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-12-02T15:22:53+10:00",
-   "last_updated_text": "Wed 02 Dec 2026 03:22 PM AEST",
+   "last_updated": "2026-12-04T17:51:07+10:00",
+   "last_updated_text": "Fri 04 Dec 2026 05:51 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
