@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T10:25:48+10:00",
- "generated_at_text": "Thu 03 Dec 2026 10:25 AM AEST",
+ "generated_at": "2026-12-04T11:20:01+10:00",
+ "generated_at_text": "Fri 04 Dec 2026 11:20 AM AEST",
  "stale": false,
  "source": {
   "used": "api",
   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-03T10:24:29+10:00",
+  "feed_published": "2026-12-04T11:18:40+10:00",
   "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
@@ -22,8 +22,8 @@
   {
    "id": "ipswich",
    "name": "Ipswich",
-   "count": 0,
-   "closed": 0,
+   "count": 1,
+   "closed": 1,
    "partial": 0
   },
   {
@@ -41,7 +41,7 @@
    "partial": 1
   }
  ],
- "count": 14,
+ "count": 15,
  "excluded": [
   {
    "id": 750590,
@@ -83,16 +83,6 @@
    "geometry": {
     "points": [],
     "lines": [
-     [
-      [
-       -27.83878,
-       151.45014
-      ],
-      [
-       -27.86253,
-       151.44641
-      ]
-     ],
      [
       [
        -27.81511,
@@ -214,6 +204,16 @@
        -27.83878,
        151.45012
       ]
+     ],
+     [
+      [
+       -27.83878,
+       151.45014
+      ],
+      [
+       -27.86253,
+       151.44641
+      ]
      ]
     ]
    }
@@ -235,8 +235,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-05T14:26:00+10:00",
-   "last_updated": "2026-12-02T09:54:02+10:00",
-   "last_updated_text": "Wed 02 Dec 2026 09:54 AM AEST",
+   "last_updated": "2026-12-03T12:52:01+10:00",
+   "last_updated_text": "Thu 03 Dec 2026 12:52 PM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845725",
@@ -623,8 +623,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T09:09:00+10:00",
-   "last_updated": "2026-12-02T09:32:15+10:00",
-   "last_updated_text": "Wed 02 Dec 2026 09:32 AM AEST",
+   "last_updated": "2026-12-04T10:39:37+10:00",
+   "last_updated_text": "Fri 04 Dec 2026 10:39 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845433",
@@ -1016,6 +1016,66 @@
      ]
     ],
     "lines": []
+   }
+  },
+  {
+   "id": 846441,
+   "road": "Peak Crossing Churchbank Weir Road / Mutdapilly Churchbank Weir Road",
+   "description": null,
+   "locality": "Mutdapilly / Peak Crossing",
+   "lga": "Scenic Rim Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Long-term flooding",
+   "due_to": "Flooding of river",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "All directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-04T08:09:00+10:00",
+   "last_updated": "2026-12-04T08:24:02+10:00",
+   "last_updated_text": "Fri 04 Dec 2026 08:24 AM AEST",
+   "provided_by": "Scenic Rim Regional Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/846441",
+   "region": "ipswich",
+   "region_name": "Ipswich",
+   "marker": [
+    -27.7711,
+    152.68369
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.77065,
+       152.68452
+      ],
+      [
+       -27.77096,
+       152.68395
+      ],
+      [
+       -27.7711,
+       152.68369
+      ],
+      [
+       -27.77128,
+       152.68336
+      ],
+      [
+       -27.77149,
+       152.683
+      ],
+      [
+       -27.77157,
+       152.68285
+      ]
+     ]
+    ]
    }
   },
   {
