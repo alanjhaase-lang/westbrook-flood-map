@@ -440,7 +440,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540089.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-06"
   },
   "540091": {
    "minor": 4.0,
@@ -458,7 +458,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540092.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-06"
   },
   "540093": {
    "minor": 5.5,
@@ -485,7 +485,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540095.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-06"
   },
   "540097": {
    "minor": 52.87,
@@ -845,7 +845,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540218.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-06"
   },
   "540220": {
    "minor": 3.15,
@@ -872,7 +872,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540223.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-06"
   },
   "540248": {
    "minor": 15.54,
@@ -1466,7 +1466,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540461.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-06"
   },
   "540462": {
    "minor": null,
@@ -1475,7 +1475,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540462.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-06"
   },
   "540463": {
    "minor": null,
@@ -1727,7 +1727,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540599.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-06"
   },
   "540604": {
    "minor": 75.5,
