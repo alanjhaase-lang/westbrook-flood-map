@@ -422,7 +422,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540087.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-07"
   },
   "540088": {
    "minor": 6.85,
@@ -476,7 +476,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65390/IDQ65390.540094.plt.shtml",
-   "checked": "2026-10-24"
+   "checked": "2026-12-07"
   },
   "540095": {
    "minor": 2.85,

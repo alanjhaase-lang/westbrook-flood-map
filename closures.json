@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T03:55:20+10:00",
- "generated_at_text": "Mon 07 Dec 2026 03:55 AM AEST",
+ "generated_at": "2026-12-07T09:52:02+10:00",
+ "generated_at_text": "Mon 07 Dec 2026 09:52 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-07T03:52:59+10:00",
+  "feed_published": "2026-12-07T09:51:31+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -85,88 +85,6 @@
    "geometry": {
     "points": [],
     "lines": [
-     [
-      [
-       -27.75174,
-       151.35292
-      ],
-      [
-       -27.75164,
-       151.35323
-      ],
-      [
-       -27.75109,
-       151.35497
-      ],
-      [
-       -27.75055,
-       151.35669
-      ],
-      [
-       -27.75019,
-       151.35783
-      ],
-      [
-       -27.74977,
-       151.35919
-      ],
-      [
-       -27.74937,
-       151.36045
-      ],
-      [
-       -27.74901,
-       151.36162
-      ],
-      [
-       -27.74859,
-       151.36298
-      ],
-      [
-       -27.74823,
-       151.36403
-      ],
-      [
-       -27.7474,
-       151.36665
-      ],
-      [
-       -27.74682,
-       151.36848
-      ],
-      [
-       -27.74627,
-       151.37018
-      ],
-      [
-       -27.74552,
-       151.37261
-      ],
-      [
-       -27.74541,
-       151.37296
-      ],
-      [
-       -27.74535,
-       151.37313
-      ],
-      [
-       -27.7453,
-       151.37326
-      ],
-      [
-       -27.74523,
-       151.37341
-      ],
-      [
-       -27.73535,
-       151.38958
-      ],
-      [
-       -27.72604,
-       151.40317
-      ]
-     ],
      [
       [
        -27.7527,
@@ -319,6 +237,88 @@
       [
        -27.78276,
        151.306
+      ]
+     ],
+     [
+      [
+       -27.75174,
+       151.35292
+      ],
+      [
+       -27.75164,
+       151.35323
+      ],
+      [
+       -27.75109,
+       151.35497
+      ],
+      [
+       -27.75055,
+       151.35669
+      ],
+      [
+       -27.75019,
+       151.35783
+      ],
+      [
+       -27.74977,
+       151.35919
+      ],
+      [
+       -27.74937,
+       151.36045
+      ],
+      [
+       -27.74901,
+       151.36162
+      ],
+      [
+       -27.74859,
+       151.36298
+      ],
+      [
+       -27.74823,
+       151.36403
+      ],
+      [
+       -27.7474,
+       151.36665
+      ],
+      [
+       -27.74682,
+       151.36848
+      ],
+      [
+       -27.74627,
+       151.37018
+      ],
+      [
+       -27.74552,
+       151.37261
+      ],
+      [
+       -27.74541,
+       151.37296
+      ],
+      [
+       -27.74535,
+       151.37313
+      ],
+      [
+       -27.7453,
+       151.37326
+      ],
+      [
+       -27.74523,
+       151.37341
+      ],
+      [
+       -27.73535,
+       151.38958
+      ],
+      [
+       -27.72604,
+       151.40317
       ]
      ]
     ]
@@ -671,8 +671,8 @@
    "information": "Caution - road damage due to flooding",
    "status": "Published",
    "start": "2026-10-28T09:15:00+10:00",
-   "last_updated": "2026-12-07T03:05:27+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 03:05 AM AEST",
+   "last_updated": "2026-12-07T08:20:03+10:00",
+   "last_updated_text": "Mon 07 Dec 2026 08:20 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837831",
@@ -761,8 +761,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-10-23T18:57:00+10:00",
-   "last_updated": "2026-11-30T06:52:01+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 06:52 AM AEST",
+   "last_updated": "2026-12-07T06:10:03+10:00",
+   "last_updated_text": "Mon 07 Dec 2026 06:10 AM AEST",
    "provided_by": "Lockyer Valley Regional Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841699",
@@ -843,8 +843,8 @@
    "information": "1 lane of bridge closed",
    "status": "Published",
    "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-12-07T03:05:21+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 03:05 AM AEST",
+   "last_updated": "2026-12-07T08:19:59+10:00",
+   "last_updated_text": "Mon 07 Dec 2026 08:19 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
@@ -895,8 +895,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T09:09:00+10:00",
-   "last_updated": "2026-12-06T13:42:43+10:00",
-   "last_updated_text": "Sun 06 Dec 2026 01:42 PM AEST",
+   "last_updated": "2026-12-07T08:19:21+10:00",
+   "last_updated_text": "Mon 07 Dec 2026 08:19 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845433",
