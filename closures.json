@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-09T04:25:48+10:00",
- "generated_at_text": "Wed 09 Dec 2026 04:25 AM AEST",
+ "generated_at": "2026-12-09T13:51:52+10:00",
+ "generated_at_text": "Wed 09 Dec 2026 01:51 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-09T04:21:42+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-09T13:50:06+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,8 +15,8 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 12,
-   "closed": 3,
+   "count": 13,
+   "closed": 4,
    "partial": 9
   },
   {
@@ -31,8 +29,8 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 2,
-   "closed": 2,
+   "count": 1,
+   "closed": 1,
    "partial": 0
   },
   {
@@ -85,6 +83,88 @@
    "geometry": {
     "points": [],
     "lines": [
+     [
+      [
+       -27.75174,
+       151.35292
+      ],
+      [
+       -27.75164,
+       151.35323
+      ],
+      [
+       -27.75109,
+       151.35497
+      ],
+      [
+       -27.75055,
+       151.35669
+      ],
+      [
+       -27.75019,
+       151.35783
+      ],
+      [
+       -27.74977,
+       151.35919
+      ],
+      [
+       -27.74937,
+       151.36045
+      ],
+      [
+       -27.74901,
+       151.36162
+      ],
+      [
+       -27.74859,
+       151.36298
+      ],
+      [
+       -27.74823,
+       151.36403
+      ],
+      [
+       -27.7474,
+       151.36665
+      ],
+      [
+       -27.74682,
+       151.36848
+      ],
+      [
+       -27.74627,
+       151.37018
+      ],
+      [
+       -27.74552,
+       151.37261
+      ],
+      [
+       -27.74541,
+       151.37296
+      ],
+      [
+       -27.74535,
+       151.37313
+      ],
+      [
+       -27.7453,
+       151.37326
+      ],
+      [
+       -27.74523,
+       151.37341
+      ],
+      [
+       -27.73535,
+       151.38958
+      ],
+      [
+       -27.72604,
+       151.40317
+      ]
+     ],
      [
       [
        -27.7527,
@@ -238,88 +318,6 @@
        -27.78276,
        151.306
       ]
-     ],
-     [
-      [
-       -27.75174,
-       151.35292
-      ],
-      [
-       -27.75164,
-       151.35323
-      ],
-      [
-       -27.75109,
-       151.35497
-      ],
-      [
-       -27.75055,
-       151.35669
-      ],
-      [
-       -27.75019,
-       151.35783
-      ],
-      [
-       -27.74977,
-       151.35919
-      ],
-      [
-       -27.74937,
-       151.36045
-      ],
-      [
-       -27.74901,
-       151.36162
-      ],
-      [
-       -27.74859,
-       151.36298
-      ],
-      [
-       -27.74823,
-       151.36403
-      ],
-      [
-       -27.7474,
-       151.36665
-      ],
-      [
-       -27.74682,
-       151.36848
-      ],
-      [
-       -27.74627,
-       151.37018
-      ],
-      [
-       -27.74552,
-       151.37261
-      ],
-      [
-       -27.74541,
-       151.37296
-      ],
-      [
-       -27.74535,
-       151.37313
-      ],
-      [
-       -27.7453,
-       151.37326
-      ],
-      [
-       -27.74523,
-       151.37341
-      ],
-      [
-       -27.73535,
-       151.38958
-      ],
-      [
-       -27.72604,
-       151.40317
-      ]
      ]
     ]
    }
@@ -341,8 +339,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-08T14:57:00+10:00",
-   "last_updated": "2026-12-08T15:02:02+10:00",
-   "last_updated_text": "Tue 08 Dec 2026 03:02 PM AEST",
+   "last_updated": "2026-12-09T09:00:10+10:00",
+   "last_updated_text": "Wed 09 Dec 2026 09:00 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/847483",
@@ -439,6 +437,158 @@
       [
        -27.88666,
        151.52622
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 847620,
+   "road": "Yarramalong Road",
+   "description": "Yarramalong Weir",
+   "locality": "Tummaville",
+   "lga": "Toowoomba Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "All directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-14T16:00:00+10:00",
+   "last_updated": "2026-12-09T07:50:04+10:00",
+   "last_updated_text": "Wed 09 Dec 2026 07:50 AM AEST",
+   "provided_by": "Toowoomba Regional",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/847620",
+   "region": "westbrook",
+   "region_name": "Westbrook / Toowoomba",
+   "marker": [
+    -27.83525,
+    151.44948
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.83426,
+       151.44987
+      ],
+      [
+       -27.83429,
+       151.44985
+      ],
+      [
+       -27.83445,
+       151.44971
+      ],
+      [
+       -27.83454,
+       151.4496
+      ],
+      [
+       -27.83461,
+       151.44952
+      ],
+      [
+       -27.83468,
+       151.44944
+      ],
+      [
+       -27.83475,
+       151.44937
+      ],
+      [
+       -27.83479,
+       151.44934
+      ],
+      [
+       -27.83482,
+       151.44932
+      ],
+      [
+       -27.83485,
+       151.4493
+      ],
+      [
+       -27.83489,
+       151.4493
+      ],
+      [
+       -27.83493,
+       151.44929
+      ],
+      [
+       -27.83498,
+       151.4493
+      ],
+      [
+       -27.83502,
+       151.4493
+      ],
+      [
+       -27.83505,
+       151.44931
+      ],
+      [
+       -27.8351,
+       151.44933
+      ],
+      [
+       -27.83514,
+       151.44936
+      ],
+      [
+       -27.8352,
+       151.44942
+      ],
+      [
+       -27.83525,
+       151.44948
+      ],
+      [
+       -27.83541,
+       151.44964
+      ],
+      [
+       -27.83567,
+       151.44991
+      ],
+      [
+       -27.83571,
+       151.44993
+      ],
+      [
+       -27.83576,
+       151.44996
+      ],
+      [
+       -27.8358,
+       151.44998
+      ],
+      [
+       -27.83584,
+       151.44999
+      ],
+      [
+       -27.83591,
+       151.44999
+      ],
+      [
+       -27.83599,
+       151.45
+      ],
+      [
+       -27.83607,
+       151.45001
+      ],
+      [
+       -27.83681,
+       151.44991
       ]
      ]
     ]
@@ -553,8 +703,8 @@
    "information": "Caution - road damage due to flooding",
    "status": "Published",
    "start": "2026-10-28T09:15:00+10:00",
-   "last_updated": "2026-12-08T08:33:44+10:00",
-   "last_updated_text": "Tue 08 Dec 2026 08:33 AM AEST",
+   "last_updated": "2026-12-09T07:51:46+10:00",
+   "last_updated_text": "Wed 09 Dec 2026 07:51 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837831",
@@ -725,8 +875,8 @@
    "information": "1 lane of bridge closed",
    "status": "Published",
    "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-12-08T08:33:42+10:00",
-   "last_updated_text": "Tue 08 Dec 2026 08:33 AM AEST",
+   "last_updated": "2026-12-09T09:01:03+10:00",
+   "last_updated_text": "Wed 09 Dec 2026 09:01 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
@@ -1227,44 +1377,6 @@
      [
       -27.35492,
       152.94808
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 847332,
-   "road": "Mott Street",
-   "description": null,
-   "locality": "Strathpine",
-   "lga": "Moreton Bay Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-07T12:35:00+10:00",
-   "last_updated": "2026-12-08T06:00:03+10:00",
-   "last_updated_text": "Tue 08 Dec 2026 06:00 AM AEST",
-   "provided_by": "City of Moreton Bay",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/847332",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.31307,
-    152.99036
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.31307,
-      152.99036
      ]
     ],
     "lines": []
