@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-09T13:51:52+10:00",
- "generated_at_text": "Wed 09 Dec 2026 01:51 PM AEST",
+ "generated_at": "2026-12-10T03:36:10+10:00",
+ "generated_at_text": "Thu 10 Dec 2026 03:36 AM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-09T13:50:06+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-10T03:10:47+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -15,8 +17,8 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 13,
-   "closed": 4,
+   "count": 12,
+   "closed": 3,
    "partial": 9
   },
   {
@@ -41,7 +43,7 @@
    "partial": 1
   }
  ],
- "count": 16,
+ "count": 15,
  "excluded": [
   {
    "id": 750590,
@@ -317,54 +319,6 @@
       [
        -27.78276,
        151.306
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "id": 847483,
-   "road": "Kelvinhaugh Yalangur Road",
-   "description": "Traffic Hazard - Water over Road",
-   "locality": "Kelvinhaugh",
-   "lga": "Toowoomba Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "All directions",
-   "advice": "Use alternative route",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-08T14:57:00+10:00",
-   "last_updated": "2026-12-09T09:00:10+10:00",
-   "last_updated_text": "Wed 09 Dec 2026 09:00 AM AEST",
-   "provided_by": "Toowoomba Regional",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/847483",
-   "region": "westbrook",
-   "region_name": "Westbrook / Toowoomba",
-   "marker": [
-    -27.41134,
-    151.78372
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.4112,
-       151.78256
-      ],
-      [
-       -27.41134,
-       151.78372
-      ],
-      [
-       -27.41172,
-       151.78679
       ]
      ]
     ]
