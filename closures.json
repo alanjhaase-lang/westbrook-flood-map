@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-10T17:07:32+10:00",
- "generated_at_text": "Thu 10 Dec 2026 05:07 PM AEST",
+ "generated_at": "2026-12-11T10:07:09+10:00",
+ "generated_at_text": "Fri 11 Dec 2026 10:07 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-10T17:07:05+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-11T10:04:43+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,8 +15,8 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 11,
-   "closed": 3,
+   "count": 9,
+   "closed": 1,
    "partial": 8
   },
   {
@@ -43,7 +41,7 @@
    "partial": 1
   }
  ],
- "count": 14,
+ "count": 12,
  "excluded": [
   {
    "id": 750590,
@@ -54,54 +52,6 @@
   }
  ],
  "closures": [
-  {
-   "id": 847837,
-   "road": "Kelvinhaugh Yalangur Road",
-   "description": "Traffic Hazard - Water over Road at Oakey Creek",
-   "locality": "Kelvinhaugh",
-   "lga": "Toowoomba Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "All directions",
-   "advice": "Observe signage",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-10T06:06:00+10:00",
-   "last_updated": "2026-12-10T06:10:02+10:00",
-   "last_updated_text": "Thu 10 Dec 2026 06:10 AM AEST",
-   "provided_by": "Toowoomba Regional",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/847837",
-   "region": "westbrook",
-   "region_name": "Westbrook / Toowoomba",
-   "marker": [
-    -27.41134,
-    151.78372
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.4112,
-       151.78256
-      ],
-      [
-       -27.41134,
-       151.78372
-      ],
-      [
-       -27.41172,
-       151.78679
-      ]
-     ]
-    ]
-   }
-  },
   {
    "id": 845725,
    "road": "MacWilliam Road",
@@ -119,8 +69,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-05T14:26:00+10:00",
-   "last_updated": "2026-12-10T10:18:02+10:00",
-   "last_updated_text": "Thu 10 Dec 2026 10:18 AM AEST",
+   "last_updated": "2026-12-11T06:12:07+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 06:12 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845725",
@@ -175,158 +125,6 @@
    }
   },
   {
-   "id": 847620,
-   "road": "Yarramalong Road",
-   "description": "Yarramalong Weir",
-   "locality": "Tummaville",
-   "lga": "Toowoomba Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "All directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-14T16:00:00+10:00",
-   "last_updated": "2026-12-10T10:18:03+10:00",
-   "last_updated_text": "Thu 10 Dec 2026 10:18 AM AEST",
-   "provided_by": "Toowoomba Regional",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/847620",
-   "region": "westbrook",
-   "region_name": "Westbrook / Toowoomba",
-   "marker": [
-    -27.83525,
-    151.44948
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.83426,
-       151.44987
-      ],
-      [
-       -27.83429,
-       151.44985
-      ],
-      [
-       -27.83445,
-       151.44971
-      ],
-      [
-       -27.83454,
-       151.4496
-      ],
-      [
-       -27.83461,
-       151.44952
-      ],
-      [
-       -27.83468,
-       151.44944
-      ],
-      [
-       -27.83475,
-       151.44937
-      ],
-      [
-       -27.83479,
-       151.44934
-      ],
-      [
-       -27.83482,
-       151.44932
-      ],
-      [
-       -27.83485,
-       151.4493
-      ],
-      [
-       -27.83489,
-       151.4493
-      ],
-      [
-       -27.83493,
-       151.44929
-      ],
-      [
-       -27.83498,
-       151.4493
-      ],
-      [
-       -27.83502,
-       151.4493
-      ],
-      [
-       -27.83505,
-       151.44931
-      ],
-      [
-       -27.8351,
-       151.44933
-      ],
-      [
-       -27.83514,
-       151.44936
-      ],
-      [
-       -27.8352,
-       151.44942
-      ],
-      [
-       -27.83525,
-       151.44948
-      ],
-      [
-       -27.83541,
-       151.44964
-      ],
-      [
-       -27.83567,
-       151.44991
-      ],
-      [
-       -27.83571,
-       151.44993
-      ],
-      [
-       -27.83576,
-       151.44996
-      ],
-      [
-       -27.8358,
-       151.44998
-      ],
-      [
-       -27.83584,
-       151.44999
-      ],
-      [
-       -27.83591,
-       151.44999
-      ],
-      [
-       -27.83599,
-       151.45
-      ],
-      [
-       -27.83607,
-       151.45001
-      ],
-      [
-       -27.83681,
-       151.44991
-      ]
-     ]
-    ]
-   }
-  },
-  {
    "id": 841789,
    "road": "Back Plains Road",
    "description": null,
@@ -343,8 +141,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-14T18:15:00+10:00",
-   "last_updated": "2026-12-07T14:08:09+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 02:08 PM AEST",
+   "last_updated": "2026-12-11T06:02:07+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 06:02 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841789",
@@ -391,8 +189,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-14T18:00:00+10:00",
-   "last_updated": "2026-12-07T14:10:02+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 02:10 PM AEST",
+   "last_updated": "2026-12-11T06:02:03+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 06:02 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841788",
@@ -435,8 +233,8 @@
    "information": "Caution - road damage due to flooding",
    "status": "Published",
    "start": "2026-10-28T09:15:00+10:00",
-   "last_updated": "2026-12-10T14:42:10+10:00",
-   "last_updated_text": "Thu 10 Dec 2026 02:42 PM AEST",
+   "last_updated": "2026-12-11T07:25:20+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 07:25 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837831",
@@ -511,8 +309,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-18T11:15:00+10:00",
-   "last_updated": "2026-12-07T14:10:05+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 02:10 PM AEST",
+   "last_updated": "2026-12-11T06:02:10+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 06:02 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/842681",
@@ -555,8 +353,8 @@
    "information": "1 lane of bridge closed",
    "status": "Published",
    "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-12-10T14:42:21+10:00",
-   "last_updated_text": "Thu 10 Dec 2026 02:42 PM AEST",
+   "last_updated": "2026-12-11T07:25:32+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 07:25 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
@@ -607,8 +405,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-10-26T12:24:00+10:00",
-   "last_updated": "2026-12-07T14:08:04+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 02:08 PM AEST",
+   "last_updated": "2026-12-11T06:12:04+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 06:12 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837290",
@@ -943,8 +741,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-19T07:37:00+10:00",
-   "last_updated": "2026-12-07T14:10:08+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 02:10 PM AEST",
+   "last_updated": "2026-12-11T06:02:11+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 06:02 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/842919",
