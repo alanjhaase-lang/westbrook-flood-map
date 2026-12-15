@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T02:46:26+10:00",
- "generated_at_text": "Tue 15 Dec 2026 02:46 AM AEST",
+ "generated_at": "2026-12-15T23:08:34+10:00",
+ "generated_at_text": "Tue 15 Dec 2026 11:08 PM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-15T02:42:38+10:00",
+  "feed_published": "2026-12-15T22:56:48+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -17,8 +17,8 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 9,
-   "closed": 1,
+   "count": 8,
+   "closed": 0,
    "partial": 8
   },
   {
@@ -43,7 +43,7 @@
    "partial": 1
   }
  ],
- "count": 12,
+ "count": 11,
  "excluded": [
   {
    "id": 750590,
@@ -54,78 +54,6 @@
   }
  ],
  "closures": [
-  {
-   "id": 845725,
-   "road": "MacWilliam Road",
-   "description": null,
-   "locality": "Tummaville",
-   "lga": "Toowoomba Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Long-term flooding",
-   "due_to": "Flooding of river",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "All directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-05T14:26:00+10:00",
-   "last_updated": "2026-12-14T05:54:01+10:00",
-   "last_updated_text": "Mon 14 Dec 2026 05:54 AM AEST",
-   "provided_by": "Toowoomba Regional",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845725",
-   "region": "westbrook",
-   "region_name": "Westbrook / Toowoomba",
-   "marker": [
-    -27.88677,
-    151.52582
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.88706,
-       151.5256
-      ],
-      [
-       -27.88695,
-       151.52566
-      ],
-      [
-       -27.88684,
-       151.52573
-      ],
-      [
-       -27.8868,
-       151.52577
-      ],
-      [
-       -27.88677,
-       151.52582
-      ],
-      [
-       -27.88672,
-       151.5259
-      ],
-      [
-       -27.88669,
-       151.526
-      ],
-      [
-       -27.88666,
-       151.52614
-      ],
-      [
-       -27.88666,
-       151.52622
-      ]
-     ]
-    ]
-   }
-  },
   {
    "id": 841789,
    "road": "Back Plains Road",
@@ -235,8 +163,8 @@
    "information": "Caution - road damage due to flooding",
    "status": "Published",
    "start": "2026-10-28T09:15:00+10:00",
-   "last_updated": "2026-12-14T08:37:20+10:00",
-   "last_updated_text": "Mon 14 Dec 2026 08:37 AM AEST",
+   "last_updated": "2026-12-15T14:34:59+10:00",
+   "last_updated_text": "Tue 15 Dec 2026 02:34 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837831",
@@ -355,8 +283,8 @@
    "information": "1 lane of bridge closed",
    "status": "Published",
    "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-12-14T13:54:06+10:00",
-   "last_updated_text": "Mon 14 Dec 2026 01:54 PM AEST",
+   "last_updated": "2026-12-15T14:35:00+10:00",
+   "last_updated_text": "Tue 15 Dec 2026 02:35 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
