@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T23:08:34+10:00",
- "generated_at_text": "Tue 15 Dec 2026 11:08 PM AEST",
+ "generated_at": "2026-12-16T16:32:28+10:00",
+ "generated_at_text": "Wed 16 Dec 2026 04:32 PM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-15T22:56:48+10:00",
+  "feed_published": "2026-12-16T16:30:35+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -163,8 +163,8 @@
    "information": "Caution - road damage due to flooding",
    "status": "Published",
    "start": "2026-10-28T09:15:00+10:00",
-   "last_updated": "2026-12-15T14:34:59+10:00",
-   "last_updated_text": "Tue 15 Dec 2026 02:34 PM AEST",
+   "last_updated": "2026-12-16T07:25:37+10:00",
+   "last_updated_text": "Wed 16 Dec 2026 07:25 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837831",
@@ -283,8 +283,8 @@
    "information": "1 lane of bridge closed",
    "status": "Published",
    "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-12-15T14:35:00+10:00",
-   "last_updated_text": "Tue 15 Dec 2026 02:35 PM AEST",
+   "last_updated": "2026-12-16T07:25:07+10:00",
+   "last_updated_text": "Wed 16 Dec 2026 07:25 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
