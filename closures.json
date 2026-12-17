@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T02:56:39+10:00",
- "generated_at_text": "Fri 18 Dec 2026 02:56 AM AEST",
+ "generated_at": "2026-12-18T06:57:54+10:00",
+ "generated_at_text": "Fri 18 Dec 2026 06:57 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-18T02:45:39+10:00",
+  "feed_published": "2026-12-18T06:57:27+10:00",
   "errors": [
    "api: HTTP 429"
   ]
