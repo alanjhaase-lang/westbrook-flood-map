@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-17T13:32:51+10:00",
- "generated_at_text": "Thu 17 Dec 2026 01:32 PM AEST",
+ "generated_at": "2026-12-17T20:34:16+10:00",
+ "generated_at_text": "Thu 17 Dec 2026 08:34 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-17T13:30:25+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-17T20:31:38+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -15,9 +17,9 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 6,
+   "count": 5,
    "closed": 0,
-   "partial": 6
+   "partial": 5
   },
   {
    "id": "ipswich",
@@ -41,7 +43,7 @@
    "partial": 1
   }
  ],
- "count": 9,
+ "count": 8,
  "excluded": [
   {
    "id": 750590,
@@ -94,44 +96,6 @@
       ]
      ]
     ]
-   }
-  },
-  {
-   "id": 837831,
-   "road": "Dalrymple Creek Road",
-   "description": "Near Hansens Road",
-   "locality": "Talgai",
-   "lga": "Southern Downs Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Road damage",
-   "due_to": "Earlier flooding",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Proceed with caution",
-   "information": "Caution - road damage due to flooding",
-   "status": "Published",
-   "start": "2026-10-28T09:15:00+10:00",
-   "last_updated": "2026-12-17T06:49:33+10:00",
-   "last_updated_text": "Thu 17 Dec 2026 06:49 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/837831",
-   "region": "westbrook",
-   "region_name": "Westbrook / Toowoomba",
-   "marker": [
-    -28.04474,
-    151.87866
-   ],
-   "geometry": {
-    "points": [
-     [
-      -28.04474,
-      151.87866
-     ]
-    ],
-    "lines": []
    }
   },
   {
