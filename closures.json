@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T06:44:49+10:00",
- "generated_at_text": "Mon 21 Dec 2026 06:44 AM AEST",
+ "generated_at": "2026-12-21T09:56:11+10:00",
+ "generated_at_text": "Mon 21 Dec 2026 09:56 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-21T06:42:59+10:00",
+  "feed_published": "2026-12-21T09:55:58+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -17,9 +17,9 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 5,
+   "count": 4,
    "closed": 0,
-   "partial": 5
+   "partial": 4
   },
   {
    "id": "ipswich",
@@ -43,7 +43,7 @@
    "partial": 1
   }
  ],
- "count": 8,
+ "count": 7,
  "excluded": [
   {
    "id": 750590,
@@ -115,8 +115,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-10-23T18:57:00+10:00",
-   "last_updated": "2026-12-07T06:10:03+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 06:10 AM AEST",
+   "last_updated": "2026-12-21T07:04:06+10:00",
+   "last_updated_text": "Mon 21 Dec 2026 07:04 AM AEST",
    "provided_by": "Lockyer Valley Regional Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841699",
@@ -134,58 +134,6 @@
      ]
     ],
     "lines": []
-   }
-  },
-  {
-   "id": 838419,
-   "road": "Millmerran Leyburn Road",
-   "description": "Bridge over Canal Creek",
-   "locality": "Leyburn",
-   "lga": "Toowoomba Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Road damage",
-   "due_to": "Earlier flooding",
-   "impact": "Partial lane closures",
-   "impact_type": "Closures",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Proceed with caution",
-   "information": "1 lane of bridge closed",
-   "status": "Published",
-   "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-12-20T14:54:40+10:00",
-   "last_updated_text": "Sun 20 Dec 2026 02:54 PM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
-   "region": "westbrook",
-   "region_name": "Westbrook / Toowoomba",
-   "marker": [
-    -27.90805,
-    151.55059
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.90795,
-       151.55052
-      ],
-      [
-       -27.90799,
-       151.55054
-      ],
-      [
-       -27.90805,
-       151.55059
-      ],
-      [
-       -27.90809,
-       151.55062
-      ]
-     ]
-    ]
    }
   },
   {
