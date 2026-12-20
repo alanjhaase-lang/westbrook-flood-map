@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T03:40:28+10:00",
- "generated_at_text": "Mon 21 Dec 2026 03:40 AM AEST",
+ "generated_at": "2026-12-21T06:44:49+10:00",
+ "generated_at_text": "Mon 21 Dec 2026 06:44 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-21T03:33:52+10:00",
+  "feed_published": "2026-12-21T06:42:59+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -31,8 +31,8 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 2,
-   "closed": 2,
+   "count": 1,
+   "closed": 1,
    "partial": 0
   },
   {
@@ -43,7 +43,7 @@
    "partial": 1
   }
  ],
- "count": 9,
+ "count": 8,
  "excluded": [
   {
    "id": 750590,
@@ -655,44 +655,6 @@
      [
       -27.35492,
       152.94808
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850050,
-   "road": "Mott Street",
-   "description": null,
-   "locality": "Strathpine",
-   "lga": "Moreton Bay Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-20T01:40:00+10:00",
-   "last_updated": "2026-12-20T11:50:01+10:00",
-   "last_updated_text": "Sun 20 Dec 2026 11:50 AM AEST",
-   "provided_by": "City of Moreton Bay",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850050",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.31307,
-    152.99036
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.31307,
-      152.99036
      ]
     ],
     "lines": []
