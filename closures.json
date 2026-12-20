@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-20T11:16:22+10:00",
- "generated_at_text": "Sun 20 Dec 2026 11:16 AM AEST",
+ "generated_at": "2026-12-20T16:50:09+10:00",
+ "generated_at_text": "Sun 20 Dec 2026 04:50 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-20T11:12:35+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-20T16:48:46+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -151,8 +153,8 @@
    "information": "1 lane of bridge closed",
    "status": "Published",
    "start": "2026-10-30T14:10:00+10:00",
-   "last_updated": "2026-12-18T14:31:38+10:00",
-   "last_updated_text": "Fri 18 Dec 2026 02:31 PM AEST",
+   "last_updated": "2026-12-20T14:54:40+10:00",
+   "last_updated_text": "Sun 20 Dec 2026 02:54 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838419",
@@ -674,9 +676,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-19T21:05:00+10:00",
-   "last_updated": "2026-12-20T07:15:01+10:00",
-   "last_updated_text": "Sun 20 Dec 2026 07:15 AM AEST",
+   "start": "2026-12-20T01:40:00+10:00",
+   "last_updated": "2026-12-20T11:50:01+10:00",
+   "last_updated_text": "Sun 20 Dec 2026 11:50 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850050",
