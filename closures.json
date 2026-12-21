@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T21:38:04+10:00",
- "generated_at_text": "Mon 21 Dec 2026 09:38 PM AEST",
+ "generated_at": "2026-12-22T06:27:25+10:00",
+ "generated_at_text": "Tue 22 Dec 2026 06:27 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-21T21:37:02+10:00",
+  "feed_published": "2026-12-22T06:27:07+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -31,9 +31,9 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 2,
+   "count": 3,
    "closed": 2,
-   "partial": 0
+   "partial": 1
   },
   {
    "id": "sunshine",
@@ -43,7 +43,7 @@
    "partial": 1
   }
  ],
- "count": 8,
+ "count": 9,
  "excluded": [
   {
    "id": 750590,
@@ -641,6 +641,44 @@
      [
       -27.31307,
       152.99036
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 850390,
+   "road": "Bruce Highway (Goodrich Road East)",
+   "description": "Dohles Rock Road On Ramp",
+   "locality": "Griffin",
+   "lga": "Moreton Bay Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Southbound",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-22T05:41:00+10:00",
+   "last_updated": "2026-12-22T05:44:19+10:00",
+   "last_updated_text": "Tue 22 Dec 2026 05:44 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850390",
+   "region": "brisbane",
+   "region_name": "Brisbane",
+   "marker": [
+    -27.2742,
+    153.01837
+   ],
+   "geometry": {
+    "points": [
+     [
+      -27.2742,
+      153.01837
      ]
     ],
     "lines": []
