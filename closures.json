@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-21T09:56:11+10:00",
- "generated_at_text": "Mon 21 Dec 2026 09:56 AM AEST",
+ "generated_at": "2026-12-21T13:58:42+10:00",
+ "generated_at_text": "Mon 21 Dec 2026 01:58 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-21T09:55:58+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-21T13:57:26+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -31,8 +29,8 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 1,
-   "closed": 1,
+   "count": 2,
+   "closed": 2,
    "partial": 0
   },
   {
@@ -43,7 +41,7 @@
    "partial": 1
   }
  ],
- "count": 7,
+ "count": 8,
  "excluded": [
   {
    "id": 750590,
@@ -603,6 +601,44 @@
      [
       -27.35492,
       152.94808
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 850249,
+   "road": "Mott Street",
+   "description": null,
+   "locality": "Strathpine",
+   "lga": "Moreton Bay Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-21T00:45:00+10:00",
+   "last_updated": "2026-12-21T11:00:02+10:00",
+   "last_updated_text": "Mon 21 Dec 2026 11:00 AM AEST",
+   "provided_by": "City of Moreton Bay",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850249",
+   "region": "brisbane",
+   "region_name": "Brisbane",
+   "marker": [
+    -27.31307,
+    152.99036
+   ],
+   "geometry": {
+    "points": [
+     [
+      -27.31307,
+      152.99036
      ]
     ],
     "lines": []
