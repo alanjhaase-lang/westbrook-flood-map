@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-21T13:58:42+10:00",
- "generated_at_text": "Mon 21 Dec 2026 01:58 PM AEST",
+ "generated_at": "2026-12-21T21:38:04+10:00",
+ "generated_at_text": "Mon 21 Dec 2026 09:38 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-21T13:57:26+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-21T21:37:02+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -622,9 +624,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-21T00:45:00+10:00",
-   "last_updated": "2026-12-21T11:00:02+10:00",
-   "last_updated_text": "Mon 21 Dec 2026 11:00 AM AEST",
+   "start": "2026-12-21T05:05:00+10:00",
+   "last_updated": "2026-12-21T15:15:01+10:00",
+   "last_updated_text": "Mon 21 Dec 2026 03:15 PM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850249",
