@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T01:55:27+10:00",
- "generated_at_text": "Thu 24 Dec 2026 01:55 AM AEST",
+ "generated_at": "2026-12-24T07:01:39+10:00",
+ "generated_at_text": "Thu 24 Dec 2026 07:01 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-24T01:55:01+10:00",
+  "feed_published": "2026-12-24T06:55:59+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -31,19 +31,19 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 8,
-   "closed": 8,
+   "count": 7,
+   "closed": 7,
    "partial": 0
   },
   {
    "id": "sunshine",
    "name": "Sunshine Coast",
-   "count": 12,
-   "closed": 9,
-   "partial": 3
+   "count": 8,
+   "closed": 6,
+   "partial": 2
   }
  ],
- "count": 25,
+ "count": 20,
  "excluded": [
   {
    "id": 750590,
@@ -594,8 +594,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T16:10:00+10:00",
-   "last_updated": "2026-12-23T22:00:20+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 10:00 PM AEST",
+   "last_updated": "2026-12-24T05:21:49+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 05:21 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850614",
@@ -713,9 +713,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T06:45:00+10:00",
-   "last_updated": "2026-12-23T16:50:01+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 04:50 PM AEST",
+   "start": "2026-12-23T19:15:00+10:00",
+   "last_updated": "2026-12-24T05:35:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 05:35 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850406",
@@ -751,9 +751,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T10:30:00+10:00",
-   "last_updated": "2026-12-23T20:50:03+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 08:50 PM AEST",
+   "start": "2026-12-23T19:10:00+10:00",
+   "last_updated": "2026-12-24T05:20:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 05:20 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850429",
@@ -827,9 +827,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T10:15:00+10:00",
-   "last_updated": "2026-12-23T20:25:01+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 08:25 PM AEST",
+   "start": "2026-12-23T19:15:00+10:00",
+   "last_updated": "2026-12-24T05:25:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 05:25 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850637",
@@ -844,44 +844,6 @@
      [
       -27.33401,
       152.84481
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850786,
-   "road": "Hansen Road",
-   "description": "past Jennifer Close",
-   "locality": "Yugar",
-   "lga": "Moreton Bay Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-23T10:55:00+10:00",
-   "last_updated": "2026-12-23T21:10:01+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 09:10 PM AEST",
-   "provided_by": "City of Moreton Bay",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850786",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.34462,
-    152.88154
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.34462,
-      152.88154
      ]
     ],
     "lines": []
@@ -903,9 +865,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T09:40:00+10:00",
-   "last_updated": "2026-12-23T20:00:01+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 08:00 PM AEST",
+   "start": "2026-12-23T19:30:00+10:00",
+   "last_updated": "2026-12-24T05:45:02+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 05:45 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850456",
@@ -979,9 +941,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T06:00:00+10:00",
-   "last_updated": "2026-12-23T16:05:03+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 04:05 PM AEST",
+   "start": "2026-12-23T20:40:00+10:00",
+   "last_updated": "2026-12-24T06:50:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 06:50 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850730",
@@ -996,44 +958,6 @@
      [
       -26.88012,
       152.82831
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850734,
-   "road": "Doyle Road",
-   "description": "near Cedarton Drive",
-   "locality": "Stanmore",
-   "lga": "Moreton Bay Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-23T06:00:00+10:00",
-   "last_updated": "2026-12-23T16:05:01+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 04:05 PM AEST",
-   "provided_by": "City of Moreton Bay",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850734",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.85533,
-    152.81012
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.85533,
-      152.81012
      ]
     ],
     "lines": []
@@ -1094,8 +1018,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-23T01:47:00+10:00",
-   "last_updated": "2026-12-24T00:14:22+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 12:14 AM AEST",
+   "last_updated": "2026-12-24T06:23:42+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 06:23 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850684",
@@ -1110,44 +1034,6 @@
      [
       -26.34151,
       152.89136
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850529,
-   "road": "Maleny Kenilworth Road",
-   "description": "Minchinton Gully",
-   "locality": "Conondale",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T12:16:00+10:00",
-   "last_updated": "2026-12-24T00:14:20+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 12:14 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850529",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.73224,
-    152.75436
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.73224,
-      152.75436
      ]
     ],
     "lines": []
@@ -1270,8 +1156,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-23T07:18:00+10:00",
-   "last_updated": "2026-12-23T14:52:02+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 02:52 PM AEST",
+   "last_updated": "2026-12-24T06:46:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 06:46 AM AEST",
    "provided_by": "Noosa Shire Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850708",
@@ -1289,54 +1175,6 @@
      ]
     ],
     "lines": []
-   }
-  },
-  {
-   "id": 850811,
-   "road": "Tablelands Road",
-   "description": null,
-   "locality": "Cooran",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-23T13:15:00+10:00",
-   "last_updated": "2026-12-23T13:14:02+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 01:14 PM AEST",
-   "provided_by": "Noosa Shire Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850811",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.3346,
-    152.82561
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -26.33474,
-       152.82561
-      ],
-      [
-       -26.3346,
-       152.82561
-      ],
-      [
-       -26.33441,
-       152.82565
-      ]
-     ]
-    ]
    }
   },
   {
@@ -1372,44 +1210,6 @@
      [
       -26.51284,
       152.74493
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850584,
-   "road": "Boreen Road (Louis Bazzo Drive)",
-   "description": "at Cooroora Creek",
-   "locality": "Pomona",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T14:46:00+10:00",
-   "last_updated": "2026-12-23T23:22:47+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 11:22 PM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850584",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.34739,
-    152.85882
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.34739,
-      152.85882
      ]
     ],
     "lines": []
