@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-24T11:26:24+10:00",
- "generated_at_text": "Thu 24 Dec 2026 11:26 AM AEST",
+ "generated_at": "2026-12-24T17:42:25+10:00",
+ "generated_at_text": "Thu 24 Dec 2026 05:42 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-24T11:24:43+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-24T17:39:55+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -29,19 +31,19 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 6,
-   "closed": 5,
-   "partial": 1
+   "count": 4,
+   "closed": 4,
+   "partial": 0
   },
   {
    "id": "sunshine",
    "name": "Sunshine Coast",
-   "count": 10,
-   "closed": 5,
+   "count": 8,
+   "closed": 3,
    "partial": 5
   }
  ],
- "count": 21,
+ "count": 17,
  "excluded": [
   {
    "id": 750590,
@@ -592,8 +594,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T16:10:00+10:00",
-   "last_updated": "2026-12-24T10:58:28+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 10:58 AM AEST",
+   "last_updated": "2026-12-24T15:23:51+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 03:23 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850614",
@@ -711,9 +713,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T22:55:00+10:00",
-   "last_updated": "2026-12-24T09:05:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 09:05 AM AEST",
+   "start": "2026-12-24T06:45:00+10:00",
+   "last_updated": "2026-12-24T16:55:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 04:55 PM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850406",
@@ -810,96 +812,6 @@
    }
   },
   {
-   "id": 850915,
-   "road": "Myuna Place",
-   "description": "at North Pine River",
-   "locality": "Petrie",
-   "lga": "Moreton Bay Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-24T00:55:00+10:00",
-   "last_updated": "2026-12-24T11:05:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 11:05 AM AEST",
-   "provided_by": "City of Moreton Bay",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850915",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.26705,
-    152.95655
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.26705,
-      152.95655
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 851022,
-   "road": "Austin Street",
-   "description": "Between Breakfast Creek Road and Newstead Terrace",
-   "locality": "Newstead",
-   "lga": "Brisbane City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "Lane or lanes reduced",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Unknown",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-24T10:13:00+10:00",
-   "last_updated": "2026-12-24T10:15:09+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 10:15 AM AEST",
-   "provided_by": "Brisbane City Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851022",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.44603,
-    153.04429
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.44618,
-       153.04536
-      ],
-      [
-       -27.44603,
-       153.04429
-      ],
-      [
-       -27.44597,
-       153.04387
-      ],
-      [
-       -27.44588,
-       153.04322
-      ]
-     ]
-    ]
-   }
-  },
-  {
    "id": 850730,
    "road": "Cove Road",
    "description": "at Commissioners Flat",
@@ -915,9 +827,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T20:40:00+10:00",
-   "last_updated": "2026-12-24T06:50:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 06:50 AM AEST",
+   "start": "2026-12-24T06:30:00+10:00",
+   "last_updated": "2026-12-24T16:50:02+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 04:50 PM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850730",
@@ -932,82 +844,6 @@
      [
       -26.88012,
       152.82831
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850438,
-   "road": "Hill Street",
-   "description": "Water over road",
-   "locality": "Pomona",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T08:00:00+10:00",
-   "last_updated": "2026-12-24T07:04:14+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 07:04 AM AEST",
-   "provided_by": "Noosa Shire Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850438",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.36666,
-    152.85849
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.36666,
-      152.85849
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850684,
-   "road": "Louis Bazzo Drive (Boreen Road)",
-   "description": "Near McCabes road",
-   "locality": "Pomona",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "All directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-23T01:47:00+10:00",
-   "last_updated": "2026-12-24T10:49:57+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 10:49 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850684",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.34151,
-    152.89136
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.34151,
-      152.89136
      ]
     ],
     "lines": []
@@ -1030,8 +866,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-23T07:18:00+10:00",
-   "last_updated": "2026-12-24T06:46:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 06:46 AM AEST",
+   "last_updated": "2026-12-24T11:30:02+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 11:30 AM AEST",
    "provided_by": "Noosa Shire Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850708",
@@ -1068,8 +904,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-23T12:00:00+10:00",
-   "last_updated": "2026-12-23T12:06:01+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 12:06 PM AEST",
+   "last_updated": "2026-12-24T12:26:08+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 12:26 PM AEST",
    "provided_by": "Gympie Regional Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850791",
@@ -1106,8 +942,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T14:45:00+10:00",
-   "last_updated": "2026-12-23T11:38:01+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 11:38 AM AEST",
+   "last_updated": "2026-12-24T12:08:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 12:08 PM AEST",
    "provided_by": "Noosa Shire Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850583",
