@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T17:42:25+10:00",
- "generated_at_text": "Thu 24 Dec 2026 05:42 PM AEST",
+ "generated_at": "2026-12-25T01:07:41+10:00",
+ "generated_at_text": "Fri 25 Dec 2026 01:07 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-24T17:39:55+10:00",
+  "feed_published": "2026-12-25T00:48:44+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -594,8 +594,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T16:10:00+10:00",
-   "last_updated": "2026-12-24T15:23:51+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 03:23 PM AEST",
+   "last_updated": "2026-12-24T21:47:17+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 09:47 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850614",
@@ -789,9 +789,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-24T00:30:00+10:00",
-   "last_updated": "2026-12-24T10:35:02+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 10:35 AM AEST",
+   "start": "2026-12-24T10:30:00+10:00",
+   "last_updated": "2026-12-24T21:00:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 09:00 PM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850456",
