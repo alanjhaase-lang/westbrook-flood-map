@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-24T07:01:39+10:00",
- "generated_at_text": "Thu 24 Dec 2026 07:01 AM AEST",
+ "generated_at": "2026-12-24T11:26:24+10:00",
+ "generated_at_text": "Thu 24 Dec 2026 11:26 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-24T06:55:59+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-24T11:24:43+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -31,19 +29,19 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 7,
-   "closed": 7,
-   "partial": 0
+   "count": 6,
+   "closed": 5,
+   "partial": 1
   },
   {
    "id": "sunshine",
    "name": "Sunshine Coast",
-   "count": 8,
-   "closed": 6,
-   "partial": 2
+   "count": 10,
+   "closed": 5,
+   "partial": 5
   }
  ],
- "count": 20,
+ "count": 21,
  "excluded": [
   {
    "id": 750590,
@@ -122,8 +120,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-10-23T18:57:00+10:00",
-   "last_updated": "2026-12-21T07:04:06+10:00",
-   "last_updated_text": "Mon 21 Dec 2026 07:04 AM AEST",
+   "last_updated": "2026-12-24T07:04:03+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 07:04 AM AEST",
    "provided_by": "Lockyer Valley Regional Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/841699",
@@ -594,8 +592,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T16:10:00+10:00",
-   "last_updated": "2026-12-24T05:21:49+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 05:21 AM AEST",
+   "last_updated": "2026-12-24T10:58:28+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 10:58 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850614",
@@ -713,9 +711,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T19:15:00+10:00",
-   "last_updated": "2026-12-24T05:35:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 05:35 AM AEST",
+   "start": "2026-12-23T22:55:00+10:00",
+   "last_updated": "2026-12-24T09:05:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 09:05 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850406",
@@ -730,44 +728,6 @@
      [
       -27.21834,
       153.03025
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850429,
-   "road": "Curtis Road",
-   "description": null,
-   "locality": "Cedar Creek",
-   "lga": "Moreton Bay Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-23T19:10:00+10:00",
-   "last_updated": "2026-12-24T05:20:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 05:20 AM AEST",
-   "provided_by": "City of Moreton Bay",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850429",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.33597,
-    152.8284
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.33597,
-      152.8284
      ]
     ],
     "lines": []
@@ -812,44 +772,6 @@
    }
   },
   {
-   "id": 850637,
-   "road": "Gordons Road",
-   "description": "at lower crossing",
-   "locality": "Closeburn",
-   "lga": "Moreton Bay Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-23T19:15:00+10:00",
-   "last_updated": "2026-12-24T05:25:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 05:25 AM AEST",
-   "provided_by": "City of Moreton Bay",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850637",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.33401,
-    152.84481
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.33401,
-      152.84481
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
    "id": 850456,
    "road": "Kobble Creek Road",
    "description": "at Pringles Road",
@@ -865,9 +787,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T19:30:00+10:00",
-   "last_updated": "2026-12-24T05:45:02+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 05:45 AM AEST",
+   "start": "2026-12-24T00:30:00+10:00",
+   "last_updated": "2026-12-24T10:35:02+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 10:35 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850456",
@@ -903,9 +825,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T08:45:00+10:00",
-   "last_updated": "2026-12-23T18:55:02+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 06:55 PM AEST",
+   "start": "2026-12-24T00:55:00+10:00",
+   "last_updated": "2026-12-24T11:05:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 11:05 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850915",
@@ -923,6 +845,58 @@
      ]
     ],
     "lines": []
+   }
+  },
+  {
+   "id": 851022,
+   "road": "Austin Street",
+   "description": "Between Breakfast Creek Road and Newstead Terrace",
+   "locality": "Newstead",
+   "lga": "Brisbane City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "Lane or lanes reduced",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Unknown",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-24T10:13:00+10:00",
+   "last_updated": "2026-12-24T10:15:09+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 10:15 AM AEST",
+   "provided_by": "Brisbane City Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851022",
+   "region": "brisbane",
+   "region_name": "Brisbane",
+   "marker": [
+    -27.44603,
+    153.04429
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.44618,
+       153.04536
+      ],
+      [
+       -27.44603,
+       153.04429
+      ],
+      [
+       -27.44597,
+       153.04387
+      ],
+      [
+       -27.44588,
+       153.04322
+      ]
+     ]
+    ]
    }
   },
   {
@@ -980,8 +954,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T08:00:00+10:00",
-   "last_updated": "2026-12-23T11:30:02+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 11:30 AM AEST",
+   "last_updated": "2026-12-24T07:04:14+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 07:04 AM AEST",
    "provided_by": "Noosa Shire Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850438",
@@ -1018,8 +992,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-23T01:47:00+10:00",
-   "last_updated": "2026-12-24T06:23:42+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 06:23 AM AEST",
+   "last_updated": "2026-12-24T10:49:57+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 10:49 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850684",
@@ -1037,106 +1011,6 @@
      ]
     ],
     "lines": []
-   }
-  },
-  {
-   "id": 850547,
-   "road": "Mill Street",
-   "description": null,
-   "locality": "Pomona",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T13:12:00+10:00",
-   "last_updated": "2026-12-23T07:20:02+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 07:20 AM AEST",
-   "provided_by": "Noosa Shire Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850547",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.36191,
-    152.85777
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -26.36239,
-       152.85708
-      ],
-      [
-       -26.36234,
-       152.85715
-      ],
-      [
-       -26.36224,
-       152.85728
-      ],
-      [
-       -26.36217,
-       152.85736
-      ],
-      [
-       -26.36203,
-       152.85756
-      ],
-      [
-       -26.36191,
-       152.85777
-      ],
-      [
-       -26.36185,
-       152.85786
-      ],
-      [
-       -26.36176,
-       152.85795
-      ],
-      [
-       -26.36174,
-       152.85798
-      ],
-      [
-       -26.36174,
-       152.85799
-      ],
-      [
-       -26.36171,
-       152.85805
-      ],
-      [
-       -26.3617,
-       152.85809
-      ],
-      [
-       -26.36169,
-       152.8581
-      ],
-      [
-       -26.36169,
-       152.85815
-      ],
-      [
-       -26.36169,
-       152.85821
-      ],
-      [
-       -26.3617,
-       152.85831
-      ]
-     ]
-    ]
    }
   },
   {
@@ -1268,6 +1142,126 @@
    }
   },
   {
+   "id": 851002,
+   "road": "Howard Street / Noosa Parade",
+   "description": "Water over road",
+   "locality": "Noosaville",
+   "lga": "Noosa Shire",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "Lane or lanes reduced",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Eastbound",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-24T09:00:00+10:00",
+   "last_updated": "2026-12-24T11:02:01+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 11:02 AM AEST",
+   "provided_by": "Noosa Shire Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851002",
+   "region": "sunshine",
+   "region_name": "Sunshine Coast",
+   "marker": [
+    -26.39638,
+    153.07162
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -26.39643,
+       153.07143
+      ],
+      [
+       -26.39638,
+       153.07162
+      ],
+      [
+       -26.39636,
+       153.07174
+      ],
+      [
+       -26.39633,
+       153.07193
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 850997,
+   "road": "Lake Weyba Drive",
+   "description": "Water over road",
+   "locality": "Noosaville",
+   "lga": "Noosa Shire",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-24T08:30:00+10:00",
+   "last_updated": "2026-12-24T08:34:03+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 08:34 AM AEST",
+   "provided_by": "Noosa Shire Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850997",
+   "region": "sunshine",
+   "region_name": "Sunshine Coast",
+   "marker": [
+    -26.42124,
+    153.07323
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -26.42057,
+       153.07282
+      ],
+      [
+       -26.4209,
+       153.07302
+      ],
+      [
+       -26.42124,
+       153.07323
+      ],
+      [
+       -26.42151,
+       153.07338
+      ],
+      [
+       -26.4216,
+       153.07346
+      ],
+      [
+       -26.42162,
+       153.07347
+      ],
+      [
+       -26.42164,
+       153.07348
+      ],
+      [
+       -26.42165,
+       153.07348
+      ]
+     ]
+    ]
+   }
+  },
+  {
    "id": 844851,
    "road": "Lowermill Road",
    "description": null,
@@ -1303,6 +1297,78 @@
      ]
     ],
     "lines": []
+   }
+  },
+  {
+   "id": 850990,
+   "road": "Weyba Road",
+   "description": "Water Over Road",
+   "locality": "Noosaville",
+   "lga": "Noosa Shire",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-24T08:15:00+10:00",
+   "last_updated": "2026-12-24T08:22:02+10:00",
+   "last_updated_text": "Thu 24 Dec 2026 08:22 AM AEST",
+   "provided_by": "Noosa Shire Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850990",
+   "region": "sunshine",
+   "region_name": "Sunshine Coast",
+   "marker": [
+    -26.40401,
+    153.07281
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -26.40374,
+       153.07227
+      ],
+      [
+       -26.40387,
+       153.0726
+      ],
+      [
+       -26.40395,
+       153.07273
+      ],
+      [
+       -26.40401,
+       153.07281
+      ],
+      [
+       -26.40403,
+       153.07285
+      ],
+      [
+       -26.40407,
+       153.07298
+      ],
+      [
+       -26.4041,
+       153.07304
+      ],
+      [
+       -26.40411,
+       153.07306
+      ],
+      [
+       -26.40413,
+       153.07308
+      ]
+     ]
+    ]
    }
   }
  ]
