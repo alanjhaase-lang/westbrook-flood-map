@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T00:59:03+10:00",
- "generated_at_text": "Sat 26 Dec 2026 12:59 AM AEST",
+ "generated_at": "2026-12-26T06:27:56+10:00",
+ "generated_at_text": "Sat 26 Dec 2026 06:27 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-26T00:57:40+10:00",
+  "feed_published": "2026-12-26T06:18:36+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -38,12 +38,12 @@
   {
    "id": "sunshine",
    "name": "Sunshine Coast",
-   "count": 8,
-   "closed": 3,
+   "count": 7,
+   "closed": 2,
    "partial": 5
   }
  ],
- "count": 15,
+ "count": 14,
  "excluded": [
   {
    "id": 750590,
@@ -594,8 +594,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T16:10:00+10:00",
-   "last_updated": "2026-12-25T23:54:48+10:00",
-   "last_updated_text": "Fri 25 Dec 2026 11:54 PM AEST",
+   "last_updated": "2026-12-26T06:13:38+10:00",
+   "last_updated_text": "Sat 26 Dec 2026 06:13 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850614",
@@ -730,44 +730,6 @@
      [
       -27.35492,
       152.94808
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850730,
-   "road": "Cove Road",
-   "description": "at Commissioners Flat",
-   "locality": "Commissioners Flat",
-   "lga": "Moreton Bay Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-25T06:00:00+10:00",
-   "last_updated": "2026-12-25T16:15:01+10:00",
-   "last_updated_text": "Fri 25 Dec 2026 04:15 PM AEST",
-   "provided_by": "City of Moreton Bay",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850730",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.88012,
-    152.82831
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.88012,
-      152.82831
      ]
     ],
     "lines": []
