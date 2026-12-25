@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-25T06:38:15+10:00",
- "generated_at_text": "Fri 25 Dec 2026 06:38 AM AEST",
+ "generated_at": "2026-12-25T10:46:28+10:00",
+ "generated_at_text": "Fri 25 Dec 2026 10:46 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-25T06:36:25+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-25T10:45:30+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -31,9 +29,9 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 4,
-   "closed": 4,
-   "partial": 0
+   "count": 5,
+   "closed": 3,
+   "partial": 2
   },
   {
    "id": "sunshine",
@@ -43,7 +41,7 @@
    "partial": 5
   }
  ],
- "count": 17,
+ "count": 18,
  "excluded": [
   {
    "id": 750590,
@@ -594,8 +592,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T16:10:00+10:00",
-   "last_updated": "2026-12-25T06:14:59+10:00",
-   "last_updated_text": "Fri 25 Dec 2026 06:14 AM AEST",
+   "last_updated": "2026-12-25T08:44:59+10:00",
+   "last_updated_text": "Fri 25 Dec 2026 08:44 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850614",
@@ -751,9 +749,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-22T18:30:00+10:00",
-   "last_updated": "2026-12-23T05:25:01+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 05:25 AM AEST",
+   "start": "2026-12-24T22:00:00+10:00",
+   "last_updated": "2026-12-25T10:20:01+10:00",
+   "last_updated_text": "Fri 25 Dec 2026 10:20 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/717127",
@@ -774,38 +772,158 @@
    }
   },
   {
-   "id": 850456,
-   "road": "Kobble Creek Road",
-   "description": "at Pringles Road",
-   "locality": "Kobble Creek",
-   "lga": "Moreton Bay Regional",
+   "id": 851227,
+   "road": "Abbotsford Road",
+   "description": "Left lanes between Taylor Street and Allison Street",
+   "locality": "Bowen Hills",
+   "lga": "Brisbane City",
    "event_type": "Flooding",
    "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
+   "due_to": "Water over road",
+   "impact": "Lane or lanes reduced",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
    "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
+   "advice": "Proceed with caution",
    "information": null,
    "status": "Published",
-   "start": "2026-12-24T10:30:00+10:00",
-   "last_updated": "2026-12-24T21:00:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 09:00 PM AEST",
-   "provided_by": "City of Moreton Bay",
+   "start": "2026-12-25T10:13:00+10:00",
+   "last_updated": "2026-12-25T10:15:06+10:00",
+   "last_updated_text": "Fri 25 Dec 2026 10:15 AM AEST",
+   "provided_by": "Brisbane City Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850456",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851227",
    "region": "brisbane",
    "region_name": "Brisbane",
    "marker": [
-    -27.24913,
-    152.82902
+    -27.43669,
+    153.0413
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.4346,
+       153.04233
+      ],
+      [
+       -27.43467,
+       153.04231
+      ],
+      [
+       -27.435,
+       153.04216
+      ],
+      [
+       -27.4351,
+       153.04211
+      ],
+      [
+       -27.43528,
+       153.04201
+      ],
+      [
+       -27.43535,
+       153.04198
+      ],
+      [
+       -27.43564,
+       153.04183
+      ],
+      [
+       -27.43606,
+       153.04162
+      ],
+      [
+       -27.43643,
+       153.04144
+      ],
+      [
+       -27.43669,
+       153.0413
+      ],
+      [
+       -27.43686,
+       153.04124
+      ],
+      [
+       -27.43695,
+       153.04121
+      ],
+      [
+       -27.43742,
+       153.04104
+      ],
+      [
+       -27.43764,
+       153.04097
+      ],
+      [
+       -27.43784,
+       153.0409
+      ],
+      [
+       -27.43804,
+       153.04084
+      ],
+      [
+       -27.43813,
+       153.04083
+      ],
+      [
+       -27.43819,
+       153.04082
+      ],
+      [
+       -27.43826,
+       153.04082
+      ],
+      [
+       -27.43849,
+       153.04082
+      ],
+      [
+       -27.43855,
+       153.04081
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 851225,
+   "road": "Longland Street (Ann Street)",
+   "description": "All lanes both directions.",
+   "locality": "Fortitude Valley",
+   "lga": "Brisbane City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "All directions",
+   "advice": "Use alternative route",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-25T10:10:00+10:00",
+   "last_updated": "2026-12-25T10:33:15+10:00",
+   "last_updated_text": "Fri 25 Dec 2026 10:33 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851225",
+   "region": "brisbane",
+   "region_name": "Brisbane",
+   "marker": [
+    -27.4508,
+    153.04127
    ],
    "geometry": {
     "points": [
      [
-      -27.24913,
-      152.82902
+      -27.4508,
+      153.04127
      ]
     ],
     "lines": []
