@@ -206,7 +206,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.040874.plt.shtml",
-   "checked": "2026-11-26"
+   "checked": "2026-12-27"
   },
   "040875": {
    "minor": 14.5,
@@ -233,7 +233,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.040985.plt.shtml",
-   "checked": "2026-11-26"
+   "checked": "2026-12-27"
   },
   "041345": {
    "minor": 3.0,
@@ -488,13 +488,13 @@
    "checked": "2026-12-06"
   },
   "540097": {
-   "minor": 52.87,
-   "moderate": 53.87,
-   "major": 54.87,
-   "datum": "AHD",
+   "minor": 4.0,
+   "moderate": 5.0,
+   "major": 6.0,
+   "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540097.plt.shtml",
-   "checked": "2026-11-26"
+   "checked": "2026-12-27"
   },
   "540107": {
    "minor": null,
@@ -1214,7 +1214,7 @@
    "datum": "AHD",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540378.plt.shtml",
-   "checked": "2026-11-26"
+   "checked": "2026-12-27"
   },
   "540384": {
    "minor": null,
@@ -1556,7 +1556,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540501.plt.shtml",
-   "checked": "2026-11-26"
+   "checked": "2026-12-27"
   },
   "540503": {
    "minor": null,
@@ -1835,7 +1835,7 @@
    "datum": "AHD",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540646.plt.shtml",
-   "checked": "2026-11-26"
+   "checked": "2026-12-27"
   },
   "540658": {
    "minor": null,
@@ -2033,7 +2033,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540728.plt.shtml",
-   "checked": "2026-11-26"
+   "checked": "2026-12-27"
   },
   "540730": {
    "minor": null,
@@ -2249,7 +2249,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDQ65389/IDQ65389.540825.plt.shtml",
-   "checked": "2026-11-26"
+   "checked": "2026-12-27"
   },
   "540829": {
    "minor": null,
