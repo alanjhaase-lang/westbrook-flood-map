@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-28T09:16:15+10:00",
- "generated_at_text": "Mon 28 Dec 2026 09:16 AM AEST",
+ "generated_at": "2026-12-28T13:03:19+10:00",
+ "generated_at_text": "Mon 28 Dec 2026 01:03 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-28T09:15:12+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-28T13:02:21+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -31,9 +29,9 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 2,
+   "count": 3,
    "closed": 2,
-   "partial": 0
+   "partial": 1
   },
   {
    "id": "sunshine",
@@ -43,7 +41,7 @@
    "partial": 5
   }
  ],
- "count": 14,
+ "count": 15,
  "excluded": [
   {
    "id": 750590,
@@ -594,8 +592,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T16:10:00+10:00",
-   "last_updated": "2026-12-28T05:56:21+10:00",
-   "last_updated_text": "Mon 28 Dec 2026 05:56 AM AEST",
+   "last_updated": "2026-12-28T10:06:11+10:00",
+   "last_updated_text": "Mon 28 Dec 2026 10:06 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850614",
@@ -730,6 +728,44 @@
      [
       -27.35492,
       152.94808
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 851713,
+   "road": "Ann Street",
+   "description": "Due to a king tide lanes are blocked",
+   "locality": "Newstead",
+   "lga": "Brisbane City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "Two lanes blocked",
+   "impact_type": "Lanes blocked",
+   "severity": "partial",
+   "direction": "Southbound",
+   "advice": "Changed traffic conditions",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-28T12:49:00+10:00",
+   "last_updated": "2026-12-28T12:51:23+10:00",
+   "last_updated_text": "Mon 28 Dec 2026 12:51 PM AEST",
+   "provided_by": "Brisbane City Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851713",
+   "region": "brisbane",
+   "region_name": "Brisbane",
+   "marker": [
+    -27.45023,
+    153.04147
+   ],
+   "geometry": {
+    "points": [
+     [
+      -27.45023,
+      153.04147
      ]
     ],
     "lines": []
