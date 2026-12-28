@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-28T13:03:19+10:00",
- "generated_at_text": "Mon 28 Dec 2026 01:03 PM AEST",
+ "generated_at": "2026-12-28T21:23:42+10:00",
+ "generated_at_text": "Mon 28 Dec 2026 09:23 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-28T13:02:21+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-28T21:15:02+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -29,9 +31,9 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 3,
-   "closed": 2,
-   "partial": 1
+   "count": 1,
+   "closed": 1,
+   "partial": 0
   },
   {
    "id": "sunshine",
@@ -41,7 +43,7 @@
    "partial": 5
   }
  ],
- "count": 15,
+ "count": 13,
  "excluded": [
   {
    "id": 750590,
@@ -576,126 +578,6 @@
    }
   },
   {
-   "id": 850614,
-   "road": "Boscombe Road",
-   "description": "between Brookfield Rd and Rafting Ground Rd",
-   "locality": "Brookfield",
-   "lga": "Brisbane City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "All directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T16:10:00+10:00",
-   "last_updated": "2026-12-28T10:06:11+10:00",
-   "last_updated_text": "Mon 28 Dec 2026 10:06 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850614",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.4958,
-    152.91358
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.49383,
-       152.91399
-      ],
-      [
-       -27.49422,
-       152.91391
-      ],
-      [
-       -27.49458,
-       152.91382
-      ],
-      [
-       -27.49474,
-       152.91379
-      ],
-      [
-       -27.49489,
-       152.91374
-      ],
-      [
-       -27.49508,
-       152.9137
-      ],
-      [
-       -27.49515,
-       152.91368
-      ],
-      [
-       -27.49529,
-       152.91366
-      ],
-      [
-       -27.49567,
-       152.9136
-      ],
-      [
-       -27.49568,
-       152.9136
-      ],
-      [
-       -27.4958,
-       152.91358
-      ],
-      [
-       -27.49627,
-       152.9135
-      ],
-      [
-       -27.49634,
-       152.91348
-      ],
-      [
-       -27.49669,
-       152.91342
-      ],
-      [
-       -27.49687,
-       152.91339
-      ],
-      [
-       -27.49723,
-       152.91333
-      ],
-      [
-       -27.49734,
-       152.91331
-      ],
-      [
-       -27.4974,
-       152.91329
-      ],
-      [
-       -27.49762,
-       152.91321
-      ],
-      [
-       -27.4977,
-       152.91317
-      ],
-      [
-       -27.49777,
-       152.91313
-      ]
-     ]
-    ]
-   }
-  },
-  {
    "id": 717127,
    "road": "Dugandan Road",
    "description": "Flood Damage at Bunya Crossing Reserve car park",
@@ -711,9 +593,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-12-26T23:25:00+10:00",
-   "last_updated": "2026-12-27T09:50:02+10:00",
-   "last_updated_text": "Sun 27 Dec 2026 09:50 AM AEST",
+   "start": "2026-12-28T05:15:00+10:00",
+   "last_updated": "2026-12-28T15:35:02+10:00",
+   "last_updated_text": "Mon 28 Dec 2026 03:35 PM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/717127",
@@ -728,44 +610,6 @@
      [
       -27.35492,
       152.94808
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 851713,
-   "road": "Ann Street",
-   "description": "Due to a king tide lanes are blocked",
-   "locality": "Newstead",
-   "lga": "Brisbane City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "Two lanes blocked",
-   "impact_type": "Lanes blocked",
-   "severity": "partial",
-   "direction": "Southbound",
-   "advice": "Changed traffic conditions",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-28T12:49:00+10:00",
-   "last_updated": "2026-12-28T12:51:23+10:00",
-   "last_updated_text": "Mon 28 Dec 2026 12:51 PM AEST",
-   "provided_by": "Brisbane City Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851713",
-   "region": "brisbane",
-   "region_name": "Brisbane",
-   "marker": [
-    -27.45023,
-    153.04147
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.45023,
-      153.04147
      ]
     ],
     "lines": []
