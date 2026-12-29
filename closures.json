@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-29T07:38:30+10:00",
- "generated_at_text": "Tue 29 Dec 2026 07:38 AM AEST",
+ "generated_at": "2026-12-29T14:00:09+10:00",
+ "generated_at_text": "Tue 29 Dec 2026 02:00 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-29T07:36:35+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-29T13:57:58+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -38,12 +36,12 @@
   {
    "id": "sunshine",
    "name": "Sunshine Coast",
-   "count": 7,
-   "closed": 2,
-   "partial": 5
+   "count": 3,
+   "closed": 1,
+   "partial": 2
   }
  ],
- "count": 13,
+ "count": 9,
  "excluded": [
   {
    "id": 750590,
@@ -51,13 +49,6 @@
    "locality": "Mulgowie",
    "lga": "Lockyer Valley Regional",
    "reason": "ended 2026-11-30T14:26:00+10:00"
-  },
-  {
-   "id": 850720,
-   "road": "Hilton Terrace / Ernest Street / State Route 6",
-   "locality": "Noosaville / Tewantin",
-   "lga": "Noosa Shire",
-   "reason": "ended 2026-12-23T14:00:00+10:00"
   }
  ],
  "closures": [
@@ -616,44 +607,6 @@
    }
   },
   {
-   "id": 850708,
-   "road": "Railway Road",
-   "description": null,
-   "locality": "Cooran",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "All directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-23T07:18:00+10:00",
-   "last_updated": "2026-12-24T11:30:02+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 11:30 AM AEST",
-   "provided_by": "Noosa Shire Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850708",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.33691,
-    152.82445
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.33691,
-      152.82445
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
    "id": 850791,
    "road": "Walker Road",
    "description": "Road Closed due to Flooding",
@@ -694,12 +647,12 @@
   {
    "id": 850583,
    "road": "Hilton Terrace / Mill Street",
-   "description": null,
+   "description": "Water over road",
    "locality": "Noosaville",
    "lga": "Noosa Shire",
    "event_type": "Flooding",
    "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
+   "due_to": "Water over road",
    "impact": "Lane or lanes reduced",
    "impact_type": "Lanes affected",
    "severity": "partial",
@@ -708,8 +661,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-22T14:45:00+10:00",
-   "last_updated": "2026-12-24T12:08:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 12:08 PM AEST",
+   "last_updated": "2026-12-29T13:12:01+10:00",
+   "last_updated_text": "Tue 29 Dec 2026 01:12 PM AEST",
    "provided_by": "Noosa Shire Council",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850583",
@@ -738,126 +691,6 @@
       [
        -26.39787,
        153.05335
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "id": 851002,
-   "road": "Howard Street / Noosa Parade",
-   "description": "Water over road",
-   "locality": "Noosaville",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "Lane or lanes reduced",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Eastbound",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-24T09:00:00+10:00",
-   "last_updated": "2026-12-24T11:02:01+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 11:02 AM AEST",
-   "provided_by": "Noosa Shire Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851002",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.39638,
-    153.07162
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -26.39643,
-       153.07143
-      ],
-      [
-       -26.39638,
-       153.07162
-      ],
-      [
-       -26.39636,
-       153.07174
-      ],
-      [
-       -26.39633,
-       153.07193
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "id": 850997,
-   "road": "Lake Weyba Drive",
-   "description": "Water over road",
-   "locality": "Noosaville",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-24T08:30:00+10:00",
-   "last_updated": "2026-12-24T08:34:03+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 08:34 AM AEST",
-   "provided_by": "Noosa Shire Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850997",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.42124,
-    153.07323
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -26.42057,
-       153.07282
-      ],
-      [
-       -26.4209,
-       153.07302
-      ],
-      [
-       -26.42124,
-       153.07323
-      ],
-      [
-       -26.42151,
-       153.07338
-      ],
-      [
-       -26.4216,
-       153.07346
-      ],
-      [
-       -26.42162,
-       153.07347
-      ],
-      [
-       -26.42164,
-       153.07348
-      ],
-      [
-       -26.42165,
-       153.07348
       ]
      ]
     ]
@@ -899,78 +732,6 @@
      ]
     ],
     "lines": []
-   }
-  },
-  {
-   "id": 850990,
-   "road": "Weyba Road",
-   "description": "Water Over Road",
-   "locality": "Noosaville",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-24T08:15:00+10:00",
-   "last_updated": "2026-12-24T08:22:02+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 08:22 AM AEST",
-   "provided_by": "Noosa Shire Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850990",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.40401,
-    153.07281
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -26.40374,
-       153.07227
-      ],
-      [
-       -26.40387,
-       153.0726
-      ],
-      [
-       -26.40395,
-       153.07273
-      ],
-      [
-       -26.40401,
-       153.07281
-      ],
-      [
-       -26.40403,
-       153.07285
-      ],
-      [
-       -26.40407,
-       153.07298
-      ],
-      [
-       -26.4041,
-       153.07304
-      ],
-      [
-       -26.40411,
-       153.07306
-      ],
-      [
-       -26.40413,
-       153.07308
-      ]
-     ]
-    ]
    }
   }
  ]
