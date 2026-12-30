@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-30T06:16:34+10:00",
- "generated_at_text": "Wed 30 Dec 2026 06:16 AM AEST",
+ "generated_at": "2026-12-30T11:26:24+10:00",
+ "generated_at_text": "Wed 30 Dec 2026 11:26 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-30T06:12:40+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-30T11:23:02+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -38,12 +36,12 @@
   {
    "id": "sunshine",
    "name": "Sunshine Coast",
-   "count": 3,
-   "closed": 1,
+   "count": 2,
+   "closed": 0,
    "partial": 2
   }
  ],
- "count": 9,
+ "count": 8,
  "excluded": [
   {
    "id": 750590,
@@ -603,44 +601,6 @@
      [
       -27.35492,
       152.94808
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850791,
-   "road": "Walker Road",
-   "description": "Road Closed due to Flooding",
-   "locality": "Moy Pocket",
-   "lga": "Gympie Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Long-term flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-23T12:00:00+10:00",
-   "last_updated": "2026-12-24T12:26:08+10:00",
-   "last_updated_text": "Thu 24 Dec 2026 12:26 PM AEST",
-   "provided_by": "Gympie Regional Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850791",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.51284,
-    152.74493
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.51284,
-      152.74493
      ]
     ],
     "lines": []
