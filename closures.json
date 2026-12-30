@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-30T11:26:24+10:00",
- "generated_at_text": "Wed 30 Dec 2026 11:26 AM AEST",
+ "generated_at": "2026-12-30T18:17:23+10:00",
+ "generated_at_text": "Wed 30 Dec 2026 06:17 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-30T11:23:02+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-30T18:15:44+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -36,12 +38,12 @@
   {
    "id": "sunshine",
    "name": "Sunshine Coast",
-   "count": 2,
+   "count": 1,
    "closed": 0,
-   "partial": 2
+   "partial": 1
   }
  ],
- "count": 8,
+ "count": 7,
  "excluded": [
   {
    "id": 750590,
@@ -604,58 +606,6 @@
      ]
     ],
     "lines": []
-   }
-  },
-  {
-   "id": 850583,
-   "road": "Hilton Terrace / Mill Street",
-   "description": "Water over road",
-   "locality": "Noosaville",
-   "lga": "Noosa Shire",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "Lane or lanes reduced",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "All directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T14:45:00+10:00",
-   "last_updated": "2026-12-29T13:12:01+10:00",
-   "last_updated_text": "Tue 29 Dec 2026 01:12 PM AEST",
-   "provided_by": "Noosa Shire Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850583",
-   "region": "sunshine",
-   "region_name": "Sunshine Coast",
-   "marker": [
-    -26.39807,
-    153.05334
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -26.39844,
-       153.05331
-      ],
-      [
-       -26.39837,
-       153.05332
-      ],
-      [
-       -26.39807,
-       153.05334
-      ],
-      [
-       -26.39787,
-       153.05335
-      ]
-     ]
-    ]
    }
   },
   {
