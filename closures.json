@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T18:17:23+10:00",
- "generated_at_text": "Wed 30 Dec 2026 06:17 PM AEST",
+ "generated_at": "2026-12-31T02:22:20+10:00",
+ "generated_at_text": "Thu 31 Dec 2026 02:22 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-30T18:15:44+10:00",
+  "feed_published": "2026-12-31T02:09:35+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -31,8 +31,8 @@
   {
    "id": "brisbane",
    "name": "Brisbane",
-   "count": 1,
-   "closed": 1,
+   "count": 2,
+   "closed": 2,
    "partial": 0
   },
   {
@@ -43,7 +43,7 @@
    "partial": 1
   }
  ],
- "count": 7,
+ "count": 8,
  "excluded": [
   {
    "id": 750590,
@@ -568,6 +568,44 @@
       ]
      ]
     ]
+   }
+  },
+  {
+   "id": 852143,
+   "road": "Bowhill Road",
+   "description": "at Hanleys Creek",
+   "locality": "Durack",
+   "lga": "Brisbane City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes blocked",
+   "impact_type": "Lanes blocked",
+   "severity": "closed",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-31T02:07:00+10:00",
+   "last_updated": "2026-12-31T02:09:03+10:00",
+   "last_updated_text": "Thu 31 Dec 2026 02:09 AM AEST",
+   "provided_by": "Brisbane City Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852143",
+   "region": "brisbane",
+   "region_name": "Brisbane",
+   "marker": [
+    -27.58694,
+    152.98931
+   ],
+   "geometry": {
+    "points": [
+     [
+      -27.58694,
+      152.98931
+     ]
+    ],
+    "lines": []
    }
   },
   {
