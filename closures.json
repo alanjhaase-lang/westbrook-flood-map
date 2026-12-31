@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-31T12:53:42+10:00",
- "generated_at_text": "Thu 31 Dec 2026 12:53 PM AEST",
+ "generated_at": "2026-12-31T20:06:30+10:00",
+ "generated_at_text": "Thu 31 Dec 2026 08:06 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-31T12:53:07+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-31T20:00:50+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -49,13 +51,6 @@
    "locality": "Mulgowie",
    "lga": "Lockyer Valley Regional",
    "reason": "ended 2026-11-30T14:26:00+10:00"
-  },
-  {
-   "id": 852202,
-   "road": "Old Laidley Forest Hill Road",
-   "locality": "Forest Hill / Laidley North",
-   "lga": "Lockyer Valley Regional",
-   "reason": "ended 2026-05-19T12:27:50+10:00"
   }
  ],
  "closures": [
