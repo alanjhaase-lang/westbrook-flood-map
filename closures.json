@@ -1,14 +1,12 @@
 {
- "generated_at": "2027-01-01T09:05:02+10:00",
- "generated_at_text": "Fri 01 Jan 2027 09:05 AM AEST",
+ "generated_at": "2027-01-01T13:46:58+10:00",
+ "generated_at_text": "Fri 01 Jan 2027 01:46 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2027-01-01T08:59:27+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2027-01-01T13:46:04+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,9 +15,9 @@
   {
    "id": "westbrook",
    "name": "Westbrook / Toowoomba",
-   "count": 4,
+   "count": 5,
    "closed": 0,
-   "partial": 4
+   "partial": 5
   },
   {
    "id": "ipswich",
@@ -43,7 +41,7 @@
    "partial": 1
   }
  ],
- "count": 9,
+ "count": 10,
  "excluded": [
   {
    "id": 750590,
@@ -134,6 +132,50 @@
      ]
     ],
     "lines": []
+   }
+  },
+  {
+   "id": 852411,
+   "road": "Old Laidley Forest Hill Road",
+   "description": "Water Over Road",
+   "locality": "Forest Hill / Laidley North",
+   "lga": "Lockyer Valley Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "All directions",
+   "advice": "Observe signage",
+   "information": null,
+   "status": "Published",
+   "start": "2027-01-01T13:44:00+10:00",
+   "last_updated": "2027-01-01T13:46:02+10:00",
+   "last_updated_text": "Fri 01 Jan 2027 01:46 PM AEST",
+   "provided_by": "Lockyer Valley Regional Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852411",
+   "region": "westbrook",
+   "region_name": "Westbrook / Toowoomba",
+   "marker": [
+    -27.61549,
+    152.39504
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.61549,
+       152.39504
+      ],
+      [
+       -27.58294,
+       152.36905
+      ]
+     ]
+    ]
    }
   },
   {
