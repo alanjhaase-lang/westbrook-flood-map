@@ -1,14 +1,12 @@
 {
- "generated_at": "2027-01-02T05:48:59+10:00",
- "generated_at_text": "Sat 02 Jan 2027 05:48 AM AEST",
+ "generated_at": "2027-01-02T11:02:12+10:00",
+ "generated_at_text": "Sat 02 Jan 2027 11:02 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2027-01-02T05:36:46+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2027-01-02T10:57:36+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -631,8 +629,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-12-31T22:59:00+10:00",
-   "last_updated": "2027-01-02T04:17:54+10:00",
-   "last_updated_text": "Sat 02 Jan 2027 04:17 AM AEST",
+   "last_updated": "2027-01-02T07:04:58+10:00",
+   "last_updated_text": "Sat 02 Jan 2027 07:04 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852318",
@@ -788,9 +786,9 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2027-01-01T06:09:00+10:00",
-   "last_updated": "2027-01-01T16:20:01+10:00",
-   "last_updated_text": "Fri 01 Jan 2027 04:20 PM AEST",
+   "start": "2027-01-01T20:40:00+10:00",
+   "last_updated": "2027-01-02T07:00:02+10:00",
+   "last_updated_text": "Sat 02 Jan 2027 07:00 AM AEST",
    "provided_by": "City of Moreton Bay",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852332",
